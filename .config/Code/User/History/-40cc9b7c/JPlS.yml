@@ -1,0 +1,208 @@
+---
+  - hosts: all
+    become: true
+
+    vars:
+    
+      nagios_version: "4.5.11"
+      nagios_plugins_version: "2.3.3"
+      nagios_user: nagios
+      nagios_group: nagcmd
+      nagios_username: nagiosadmin
+      nagios_password: 041798
+
+
+    tasks:
+
+
+    - name: Ensure htpasswd.users file exists
+      file:
+        path: "/usr/local/nagios/etc/htpasswd.users"
+        state: touch  # Creates the file if it doesn't exist
+        mode: '0640'
+        owner: "{{ nagios_user }}"
+        group: "{{ nagios_group }}"
+
+    - name: Set Nagios web interface credentials
+      ansible.builtin.lineinfile:
+        path: "/usr/local/nagios/etc/htpasswd.users"
+        regexp: "^{{ nagios_username }}:"
+        line: "{{ nagios_username }}:{{ nagios_password }}"
+      no_log: true  # Hide credentials in output logs for security
+
+    - name: Restart Apache to apply the changes
+      service:
+        name: apache2
+        state: restarted
+
+    - name: install essentials ubuntu
+      apt:
+        name:
+          - build-essential
+          - apache2
+          - php
+          - openssl
+          - perl
+          - make
+          - php-gd
+          - libgd-dev
+          - libapache2-mod-php
+          - libperl-dev
+          - libssl-dev
+          - daemon
+          - wget
+          - apache2-utils
+          - unzip
+        state: present
+        update_cache: yes
+      when: ansible_distribution == "Ubuntu"
+
+
+    - name: Install Essentials for CentOS
+      dnf: 
+          name:
+          - gcc
+          - glibc
+          - glibc-common
+          - wget
+          - unzip
+          - httpd
+          - php
+          - gd
+          - make
+          - net-snmp
+          - openssl-devel
+          - perl
+          - perl-devel
+          - gettext
+          - autoconf
+          - automake
+          - libtool
+          state: present
+      when: ansible_distribution == "CentOS"
+
+    - name: creates nagios group
+      group:
+        name: "{{ nagios_group }}"
+        state: present
+
+    - name: create nagios group
+      ansible.builtin.group:
+        name: "{{ nagios_group }}"
+        state: present
+
+    - name: creates nagios user
+      ansible.builtin.user:
+        name: "{{ nagios_user }}"
+        group: "{{ nagios_group }}"
+        system: true
+        create_home: false
+        shell: /usr/sbin/nologin
+        state: present
+
+    - name: creates nagios user
+      user:
+        name: "{{ nagios_user }}"
+        group: "{{ nagios_group }}"
+        groups: "{{ nagios_group }}"
+        state: present
+    
+    - name: Create Nagios directory
+      file:
+        path: /usr/local/nagios
+        state: directory
+        owner: "{{ nagios_user }}"
+        group: "{{ nagios_group }}"
+        mode: '0755'
+
+    - name: Apacher user to nagcmd 
+      user:
+        name: www-data
+        groups: "{{ nagios_group }}"
+        append: yes
+      
+    - name: Download nagios core
+      get_url:
+        url: "https://assets.nagios.com/downloads/nagioscore/releases/nagios-{{ nagios_version}}.tar.gz"
+        dest: /tmp/nagios.tar.gz
+
+    - name: Extracting nagios
+      unarchive:
+        src: /tmp/nagios.tar.gz
+        dest: /tmp/
+        remote_src: yes
+    
+    - name: Configure nagios
+      command: ./configure --with-nagios-group={{ nagios_group }} --with-comand-group={{ nagios_group }} --with-httpd_conf=/etc/apache2/sites-enabled/
+      args:
+        chdir: "/tmp/nagios-{{ nagios_version}}" 
+    
+    - name: Building nagios
+      command: make all
+      args:
+        chdir: "/tmp/nagios-{{ nagios_version }}"
+
+    - name: Install nagios
+      command: make install
+      args:
+        chdir: "/tmp/nagios-{{ nagios_version }}"
+
+    - name: Install init
+      command: make install-init
+      args:
+        chdir: "/tmp/nagios-{{ nagios_version }}"
+
+    - name: Install config
+      command: make install-config
+      args:
+        chdir: "/tmp/nagios-{{ nagios_version }}"
+
+    - name: Install command mode
+      command: make install-commandmode
+      args:
+        chdir: "/tmp/nagios-{{ nagios_version }}"
+    
+    - name: install web config
+      command: make install-webconf
+      args:
+        chdir: "/tmp/nagios-{{ nagios_version }}"
+
+    - name: enable apache rewrite
+      apache2_module:
+        name: rewrite 
+        state: present
+
+    - name: Restart Apacher
+      service:
+        name: apache2
+        state: restarted
+    
+    - name: Download Nagios nagios_plugins_version
+      get_url: 
+        url: "https://nagios-plugins.org/download/nagios-plugins-{{ nagios_plugins_version}}.tar.gz"
+        dest: /tmp/nagios-plugins.tar.gz
+    
+    - name: Extract plugins
+      unarchive: 
+        src: /tmp/nagios-plugins.tar.gz
+        dest: /tmp/
+        remote_src: yes
+    
+    - name: Configure Plugins
+      command: ./configure --with-nagios-user={{ nagios_user }} --with-nagios-group={{ nagios_group }}
+      args:
+        chdir: "/tmp/nagios-plugins-{{ nagios_plugins_version }}"
+    
+    - name: Verify Nagios config 
+      command: /usr/local/nagios/bin/nagios --verify-config /usr/local/nagios/etc/nagios.cfg
+
+    - name: Enable Nagios service
+      service: 
+        name: nagios
+        enabled: yes
+    
+    - name: Start Nagios
+      service:
+        name: nagios
+        state: started
+

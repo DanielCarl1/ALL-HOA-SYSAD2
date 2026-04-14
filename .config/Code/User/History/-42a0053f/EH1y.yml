@@ -1,0 +1,7 @@
+---
+# tasks file for apache
+
+
+    - name: install apache and php on Linux
+      apt:
+      name: apache2

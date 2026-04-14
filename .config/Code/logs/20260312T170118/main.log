@@ -1,0 +1,6 @@
+2026-03-12 17:01:18.495 [info] update#setState idle
+2026-03-12 17:01:49.682 [info] update#setState checking for updates
+2026-03-12 17:01:49.748 [info] update#setState available for download
+2026-03-12 17:25:27.135 [info] Extension host with pid 2883 exited with code: 0, signal: unknown.
+2026-03-12 17:29:24.329 [info] Extension host with pid 7780 exited with code: 0, signal: unknown.
+2026-03-12 17:29:24.472 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 7767]: crashed with code 15 and reason 'killed'

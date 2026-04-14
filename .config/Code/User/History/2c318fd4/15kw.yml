@@ -1,0 +1,19 @@
+---
+# 
+---
+- name: restart httpd
+  systemd:
+    name: httpd
+    state: restarted
+  when: ansible_os_family == "RedHat"
+
+- name: restart apache2
+  systemd:
+    name: apache2
+    state: restarted
+  when: ansible_os_family == "Debian"
+
+- name: restart nagios
+  systemd:
+    name: "{{ 'nagios' if ansible_os_family == 'Debian' else 'nagios' }}"
+    state: restarted

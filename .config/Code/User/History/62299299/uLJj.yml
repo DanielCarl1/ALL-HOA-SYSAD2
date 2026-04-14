@@ -1,0 +1,169 @@
+---
+# Complete Nagios Ansible Role - tasks/main.yml
+# Install + Full Configuration
+
+- name: Install Nagios on Debian/Ubuntu
+  apt:
+    name: nagios4
+    state: present
+    update_cache: yes
+  when: ansible_os_family == "Debian"
+
+- name: Install EPEL repository
+  dnf:
+    name: epel-release
+    state: present
+  when: ansible_os_family == "RedHat"
+
+- name: Enable CRB repository  
+  command: dnf config-manager --set-enabled crb
+  when: ansible_os_family == "RedHat"
+
+- name: Install Nagios on RedHat/CentOS - Complete packages
+  dnf:
+    name:
+      - nagios
+      - nagios-plugins-all
+      - nagios-plugins-nrpe
+      - nagios-plugins-perl
+      - nagios-plugins-dns
+      - nagios-plugins-disk
+      - nagios-plugins-load
+      - nagios-plugins-ping
+      - nagios-plugins-procs
+      - nagios-plugins-swap
+      - nagios-plugins-users
+      - nagios-plugins-http
+      - nagios-plugins-ssh
+      - httpd
+      - php
+    state: present
+    update_cache: yes
+  when: ansible_os_family == "RedHat"
+
+# POST-INSTALL CONFIGURATION
+- name: Create Nagios directories
+  file:
+    path: "{{ item }}"
+    state: directory
+    owner: nagios
+    group: "{{ 'nagios' if ansible_os_family == 'RedHat' else 'www-data' }}"
+    mode: '0755'
+  loop:
+    - /usr/local/nagios
+    - /usr/local/nagios/etc
+    - /usr/local/nagios/etc/objects
+    - /usr/local/nagios/var
+
+- name: Deploy Nagios main config - Debian
+  template:
+    src: nagios.cfg.j2
+    dest: /etc/nagios4/nagios.cfg
+    owner: nagios
+    group: nagios
+    mode: '0644'
+  notify: restart nagios
+  when: ansible_os_family == "Debian"
+
+- name: Deploy Nagios main config - RedHat
+  template:
+    src: nagios.cfg.j2
+    dest: /etc/nagios/nagios.cfg
+    owner: nagios
+    group: nagios
+    mode: '0644'
+  notify: restart nagios
+  when: ansible_os_family == "RedHat"
+
+- name: Deploy Nagios objects - Debian
+  template:
+    src: "{{ item.src }}"
+    dest: "{{ item.dest }}"
+    owner: nagios
+    group: nagios
+    mode: '0644'
+  loop:
+    - { src: 'contacts.cfg.j2', dest: '/etc/nagios4/objects/contacts.cfg' }
+    - { src: 'templates.cfg.j2', dest: '/etc/nagios4/objects/templates.cfg' }
+    - { src: 'timeperiods.cfg.j2', dest: '/etc/nagios4/objects/timeperiods.cfg' }
+    - { src: 'localhost.cfg.j2', dest: '/etc/nagios4/objects/localhost.cfg' }
+  notify: restart nagios
+  when: ansible_os_family == "Debian"
+
+- name: Deploy Nagios objects - RedHat
+  template:
+    src: "{{ item.src }}"
+    dest: "{{ item.dest }}"
+    owner: nagios
+    group: nagios
+    mode: '0644'
+  loop:
+    - { src: 'contacts.cfg.j2', dest: '/etc/nagios/objects/contacts.cfg' }
+    - { src: 'templates.cfg.j2', dest: '/etc/nagios/objects/templates.cfg' }
+    - { src: 'timeperiods.cfg.j2', dest: '/etc/nagios/objects/timeperiods.cfg' }
+    - { src: 'localhost.cfg.j2', dest: '/etc/nagios/objects/localhost.cfg' }
+  notify: restart nagios
+  when: ansible_os_family == "RedHat"
+
+- name: Create Nagios admin password - Debian
+  htpasswd:
+    path: /etc/nagios4/htpasswd.users
+    name: nagiosadmin
+    password: "{{ nagios_admin_password | default('nagios123') }}"
+    owner: nagios
+    group: nagios
+  notify: restart nagios
+  when: ansible_os_family == "Debian"
+
+- name: Create Nagios admin password - RedHat
+  htpasswd:
+    path: /etc/nagios/htpasswd.users
+    name: nagiosadmin
+    password: "{{ nagios_admin_password | default('nagios123') }}"
+    owner: nagios
+    group: nagios
+  notify: restart nagios
+  when: ansible_os_family == "RedHat"
+
+- name: Enable SELinux httpd config - RedHat
+  template:
+    src: nagios-selinux.conf.j2
+    dest: /etc/httpd/conf.d/nagios.conf
+    owner: root
+    group: root
+    mode: '0644'
+  notify:
+    - restart httpd
+    - restart nagios
+  when: ansible_os_family == "RedHat"
+
+- name: Enable Apache/httpd service
+  systemd:
+    name: "{{ 'apache2' if ansible_os_family == 'Debian' else 'httpd' }}"
+    enabled: yes
+    state: started
+
+- name: Enable and start Nagios service
+  systemd:
+    name: "{{ 'nagios4' if ansible_os_family == 'Debian' else 'nagios' }}"
+    enabled: yes
+    state: started
+    daemon_reload: yes
+
+- name: Verify Nagios config - Debian
+  command: nagios4 -v /etc/nagios4/nagios.cfg
+  register: nagios_verify_debian
+  failed_when: false
+  changed_when: false
+  when: ansible_os_family == "Debian"
+
+- name: Verify Nagios config - RedHat
+  command: nagios -v /etc/nagios/nagios.cfg
+  register: nagios_verify_redhat
+  failed_when: false
+  changed_when: false
+  when: ansible_os_family == "RedHat"
+
+- name: Show verification results
+  debug:
+    msg: "{{ (nagios_verify_debian.results | default([])) + (nagios_verify_redhat.results | default([])) }}"

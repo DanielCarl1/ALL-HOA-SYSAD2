@@ -1,0 +1,3 @@
+[Report]
+Uri=file:///home/daniel/ssh%20key%20ko.pub
+Message=Could not get any metadata for uri:'file:///home/daniel/ssh%20key%20ko.pub' and mime:'application/vnd.ms-publisher'

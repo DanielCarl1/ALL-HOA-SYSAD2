@@ -1,0 +1,2 @@
+2026-03-12 18:01:06.952 [info] Log level: Info
+2026-03-12 18:11:17.504 [warning] [GitHubSourceControlHistoryItemDetailsProvider][_getCommitAuthor] Failed to get commit author for DanielCarl1/CPE_MIDEXAM_CARINO/1a7d12b48f0991c0cbf1a86f0b960a2ed65adba4: TypeError: Cannot read properties of null (reading 'author')

@@ -1,0 +1,78 @@
+---
+- name: Install Nagios on Debian/Ubuntu
+  apt:
+    name: nagios4
+    state: present
+    update_cache: yes
+  when: ansible_os_family == "Debian"
+
+- name: Install EPEL repository
+  dnf:
+    name: epel-release
+    state: present
+  when: ansible_os_family == "RedHat"
+
+- name: Enable CRB repository
+  command: dnf config-manager --set-enabled crb
+  when: ansible_os_family == "RedHat"
+
+- name: Install Nagios on RedHat/CentOS - Complete packages
+  dnf:
+    name:
+      - nagios
+      - nagios-plugins-all
+      - httpd
+      - php
+    state: present
+    update_cache: yes
+  when: ansible_os_family == "RedHat"
+
+- name: Create Nagios directories
+  file:
+    path: "{{ item }}"
+    state: directory
+    owner: nagios
+    group: nagios
+    mode: "0755"
+  loop:
+    - /usr/local/nagios
+    - /usr/local/nagios/etc
+    - /usr/local/nagios/etc/objects
+    - /usr/local/nagios/var
+
+- name: Create Nagios admin password (if using web UI)
+  htpasswd:
+    path: "{{ '/etc/nagios4/htpasswd.users' if ansible_os_family == 'Debian' else '/etc/nagios/htpasswd.users' }}"
+    name: nagiosadmin
+    password: "{{ nagios_admin_password | default('nagios123') }}"
+    owner: nagios
+    group: nagios
+  notify: restart nagios
+  when: ansible_os_family in ["Debian", "RedHat"]
+
+- name: Enable Apache/httpd service
+  systemd:
+    name: "{{ 'apache2' if ansible_os_family == 'Debian' else 'httpd' }}"
+    enabled: yes
+    state: started
+
+- name: Enable and start Nagios service
+  systemd:
+    name: nagios
+    enabled: yes
+    state: started
+    daemon_reload: yes
+  become: yes
+  when: '"nagios" in ansible_facts.packages or "'nagios4" in ansible_facts.packages'
+
+- name: Verify Nagios config
+  command: "{{ 'nagios4' if ansible_os_family == 'Debian' else 'nagios' }} -v {{ '/etc/nagios4/nagios.cfg' if ansible_os_family == 'Debian' else '/etc/nagios/nagios.cfg' }}"
+  register: nagios_verify
+  failed_when: false
+  changed_when: false
+  when: ansible_os_family in ["Debian", "RedHat"]
+
+- name: Show verification results
+  debug:
+    var: nagios_verify.stdout_lines
+  when: ansible_os_family in ["Debian", "RedHat"]

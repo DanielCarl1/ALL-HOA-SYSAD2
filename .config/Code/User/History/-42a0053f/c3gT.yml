@@ -1,0 +1,10 @@
+---
+# tasks file for apache
+hosts: all
+become: true
+tasks: 
+
+    - name: install apache2 package
+      apt: 
+        update_cache: yes
+      when: ansible_distribution == "Ubuntu"

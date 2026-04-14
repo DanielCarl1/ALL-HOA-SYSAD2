@@ -1,0 +1,88 @@
+---
+- name: Install Essentials for Ubuntu
+  apt:
+    name: [build-essential, apache2, php, openssl, perl, make, php-gd, libgd-dev, libapache2-mod-php, libperl-dev, libssl-dev, daemon, wget, apache2-utils, unzip]
+    state: present
+    update_cache: yes
+  when: ansible_os_family == "Debian"
+
+- name: Install Essentials for CentOS/RHEL
+  dnf:
+    name: [gcc, glibc, glibc-common, wget, unzip, httpd, php, gd, gd-devel, make, net-snmp, openssl-devel, perl, perl-devel, gettext, autoconf, automake, libtool, python3-pip]
+    state: present
+  when: ansible_os_family == "RedHat"
+
+- name: Create Nagios group
+  group:
+    name: "{{ nagios_group }}"
+    state: present
+
+- name: Create Nagios user
+  user:
+    name: "{{ nagios_user }}"
+    groups: "{{ nagios_group }}"
+    system: true
+    shell: /usr/sbin/nologin
+
+- name: Add Apache user to Nagios group
+  user:
+    name: "{{ web_user }}"
+    groups: "{{ nagios_group }}"
+    append: yes
+
+- name: Download and Extract Nagios Core
+  unarchive:
+    src: "https://assets.nagios.com/downloads/nagioscore/releases/nagios-{{ nagios_version }}.tar.gz"
+    dest: /tmp/
+    remote_src: yes
+
+- name: Configure Nagios Core
+  command: "./configure --with-nagios-group={{ nagios_user }} --with-command-group={{ nagios_group }} --with-httpd-conf={{ apache_conf_dir }}"
+  args:
+    chdir: "/tmp/nagios-{{ nagios_version }}"
+
+- name: Build and Install Nagios Core
+  shell: "make all && make install && make install-init && make install-config && make install-commandmode && make install-webconf"
+  args:
+    chdir: "/tmp/nagios-{{ nagios_version }}"
+
+- name: Install passlib for htpasswd module
+  package:
+    name: "{{ 'python3-passlib' if ansible_os_family == 'Debian' else 'python3-passlib' }}"
+    state: present
+
+- name: Set Nagios web interface credentials
+  htpasswd:
+    path: /usr/local/nagios/etc/htpasswd.users
+    name: "{{ nagios_username }}"
+    password: "{{ nagios_password }}"
+    owner: "{{ nagios_user }}"
+    group: "{{ web_user }}"
+    mode: '0640'
+
+- name: Enable Apache modules (Ubuntu)
+  apache2_module:
+    name: "{{ item }}"
+    state: present
+  loop: [rewrite, cgi]
+  when: ansible_os_family == "Debian"
+
+- name: Download and Extract Nagios Plugins
+  unarchive:
+    src: "https://nagios-plugins.org/download/nagios-plugins-{{ nagios_plugins_version }}.tar.gz"
+    dest: /tmp/
+    remote_src: yes
+
+- name: Build and Install Plugins
+  shell: "./configure --with-nagios-user={{ nagios_user }} --with-nagios-group={{ nagios_group }} && make && make install"
+  args:
+    chdir: "/tmp/nagios-plugins-{{ nagios_plugins_version }}"
+
+- name: Start and Enable Services
+  service:
+    name: "{{ item }}"
+    state: restarted
+    enabled: yes
+  loop:
+    - "{{ 'apache2' if ansible_os_family == 'Debian' else 'httpd' }}"
+    - nagios

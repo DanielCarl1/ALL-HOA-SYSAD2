@@ -1,0 +1,97 @@
+---
+# tasks file for nagios
+---
+- name: Install Nagios Server on Ubuntu
+  hosts: all
+  become: true
+  tasks:
+    - name: Update apt package cache
+      apt:
+        update_cache: yes
+
+    - name: Install required packages
+      apt:
+        name:
+          - apache2
+          - libapache2-mod-php
+          - build-essential
+          - libgd-dev
+          - unzip
+          - wget
+          - php
+          - gcc
+          - make
+          - autoconf
+          - apache2-utils
+          - libssl-dev
+          - bc
+        state: present
+
+    - name: Download Nagios Core
+      get_url:
+        url: https://github.com/Nagios/nagioscore/releases/download/4.4.6/nagios-4.4.6.tar.gz
+        dest: /tmp/nagios.tar.gz
+
+    - name: Extract Nagios Core
+      unarchive:
+        src: /tmp/nagios.tar.gz
+        dest: /tmp/
+        remote_src: yes
+
+    - name: Install Nagios
+      command: ./configure --with-httpd-conf=/etc/apache2/sites-available
+      args:
+        chdir: /tmp/nagios-4.4.6
+
+    - name: Compile Nagios
+      command: make
+      args:
+        chdir: /tmp/nagios-4.4.6
+
+    - name: Install Nagios binaries
+      command: make install
+      args:
+        chdir: /tmp/nagios-4.4.6
+
+    - name: Install Nagios configuration files
+      command: make install-config
+      args:
+        chdir: /tmp/nagios-4.4.6
+
+    - name: Install Nagios service
+      command: make install-init
+      args:
+        chdir: /tmp/nagios-4.4.6
+
+    - name: Install Nagios web interface
+      command: make install-webconf
+      args:
+        chdir: /tmp/nagios-4.4.6
+
+    - name: Configure Nagios web UI
+      apache2_site:
+        name: nagios
+        state: enabled
+
+    - name: Restart Apache to load Nagios config
+      service:
+        name: apache2
+        state: restarted
+
+    - name: Create Nagios admin user
+      user:
+        name: nagiosadmin
+        password: "{{ nagios_password | password_hash('sha512') }}"
+        shell: /bin/bash
+        groups: nagios
+
+    - name: Enable Nagios service to start on boot
+      systemd:
+        name: nagios
+        enabled: yes
+        state: started
+
+    - name: Clean up
+      file:
+        path: /tmp/nagios-4.4.6
+        state: absent

@@ -1,0 +1,11 @@
+2026-04-14 16:44:10.635 [info] Started local extension host with pid 4285.
+2026-04-14 16:44:15.201 [error] Failed to fetch MCP registry providers Server returned 404
+2026-04-14 16:44:29.167 [info] MCP Registry configured: https://api.mcp.github.com
+2026-04-14 16:44:36.211 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-04-14 16:44:36.546 [info] [perf] Render performance baseline is 16ms
+2026-04-14 16:45:58.040 [info] Started local extension host with pid 5075.
+2026-04-14 16:45:58.670 [info] MCP Registry configured: https://api.mcp.github.com
+2026-04-14 16:45:58.835 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-04-14 16:46:00.688 [info] [perf] Render performance baseline is 16ms
+2026-04-14 16:46:01.093 [error] Failed to fetch MCP registry providers Server returned 404
+2026-04-14 16:47:03.992 [error] An unknown error occurred. Please consult the log for more details.

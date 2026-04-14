@@ -1,0 +1,19 @@
+---
+# tasks Nagios role
+
+- name: Install Nagios on Debian/Ubuntu
+  apt:
+    name: nagios4
+    state: present
+    update_cache: yes
+  when: ansible_os_family == "Debian"
+
+- name: Install EPEL repository on RedHat/CentOS
+  yum:
+    name: epel-release
+    state: present
+  when: ansible_os_family == "RedHat"
+  yum:
+    name: nagios
+    state: present
+  when: ansible_os_family == "RedHat"

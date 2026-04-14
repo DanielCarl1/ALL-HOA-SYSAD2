@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///home/daniel/Downloads/code_1.107.1-1765982436_amd64.deb" added="2026-01-06T09:11:39.695279Z" modified="2026-01-06T09:11:39.695283Z" visited="2026-01-06T09:11:39.695279Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/vnd.debian.binary-package"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox_firefox %u&apos;" modified="2026-01-06T09:11:39.695280Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/Downloads/code_1.107.1-1765982436_amd64(1).deb" added="2026-01-06T09:27:51.117632Z" modified="2026-01-06T09:27:51.117636Z" visited="2026-01-06T09:27:51.117633Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/vnd.debian.binary-package"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox_firefox %u&apos;" modified="2026-01-06T09:27:51.117634Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/Downloads/status.cgi" added="2026-03-10T09:58:34.443485Z" modified="2026-03-10T09:58:34.443489Z" visited="2026-03-10T09:58:34.443486Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox_firefox %u&apos;" modified="2026-03-10T09:58:34.443487Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/Downloads/Midterm%20Skills%20Exam%20-%20CPE%20212%20.docx" added="2026-03-12T08:56:07.795046Z" modified="2026-03-12T08:56:07.795056Z" visited="2026-03-12T08:56:07.795047Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/vnd.openxmlformats-officedocument.wordprocessingml.document"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox_firefox %u&apos;" modified="2026-03-12T08:56:07.795049Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>

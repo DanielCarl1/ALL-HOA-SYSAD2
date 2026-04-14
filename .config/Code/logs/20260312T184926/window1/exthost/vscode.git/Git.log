@@ -1,0 +1,39 @@
+2026-03-12 18:49:32.668 [info] [main] Log level: Info
+2026-03-12 18:49:32.669 [info] [main] Validating found git in: "git"
+2026-03-12 18:49:32.669 [info] [main] Using git "2.43.0" from "git"
+2026-03-12 18:49:32.669 [info] [Model][doInitialScan] Initial repository scan started
+2026-03-12 18:49:32.669 [info] > git rev-parse --show-toplevel [32ms]
+2026-03-12 18:49:32.679 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [85ms]
+2026-03-12 18:49:32.716 [info] [Model][openRepository] Opened repository (path): /home/daniel/MIDTERMEXAM
+2026-03-12 18:49:32.716 [info] [Model][openRepository] Opened repository (real path): /home/daniel/MIDTERMEXAM
+2026-03-12 18:49:32.716 [info] [Model][openRepository] Opened repository (kind): repository
+2026-03-12 18:49:32.844 [info] > git rev-parse --show-toplevel [95ms]
+2026-03-12 18:49:32.845 [info] > git config --get commit.template [107ms]
+2026-03-12 18:49:32.964 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [78ms]
+2026-03-12 18:49:32.996 [info] > git rev-parse --show-toplevel [122ms]
+2026-03-12 18:49:33.001 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-03-12 18:49:33.035 [info] > git status -z -uall [52ms]
+2026-03-12 18:49:33.035 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [39ms]
+2026-03-12 18:49:33.057 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [10ms]
+2026-03-12 18:49:33.083 [info] > git config --get --local branch.master.vscode-merge-base [4ms]
+2026-03-12 18:49:33.084 [warning] [Git][config] git config failed: Failed to execute git
+2026-03-12 18:49:33.094 [info] > git config --get commit.template [38ms]
+2026-03-12 18:49:33.112 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2026-03-12 18:49:33.141 [info] > git status -z -uall [24ms]
+2026-03-12 18:49:33.142 [info] > git reflog master --grep-reflog=branch: Created from *. [51ms]
+2026-03-12 18:49:33.178 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [43ms]
+2026-03-12 18:49:33.185 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [27ms]
+2026-03-12 18:49:33.185 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2026-03-12 18:49:33.185 [warning] [Repository][getDefaultBranch] Failed to get default branch details: Failed to execute git.
+2026-03-12 18:49:33.392 [info] > git check-ignore -v -z --stdin [26ms]
+2026-03-12 18:49:33.402 [info] > git check-ignore -v -z --stdin [6ms]
+2026-03-12 18:49:33.441 [info] > git show --textconv :nagios/tasks/main.yml [14ms]
+2026-03-12 18:49:33.493 [info] > git ls-files --stage -- nagios/tasks/main.yml [53ms]
+2026-03-12 18:49:33.521 [info] > git cat-file -s a4c8c4dacedd37eac00c1aeff60b5042744a1be0 [19ms]
+2026-03-12 18:49:33.739 [info] > git check-ignore -v -z --stdin [14ms]
+2026-03-12 18:49:33.752 [info] > git blame --root --incremental 1a7d12b48f0991c0cbf1a86f0b960a2ed65adba4 -- nagios/tasks/main.yml [13ms]
+2026-03-12 18:50:07.499 [info] > git check-ignore -v -z --stdin [3ms]
+2026-03-12 18:50:07.542 [info] > git show --textconv :playbook.yml [14ms]
+2026-03-12 18:50:07.545 [info] > git ls-files --stage -- playbook.yml [3ms]
+2026-03-12 18:50:07.559 [info] > git cat-file -s 0a6b10c221a0c9e8c2e70381ec6791041456c981 [2ms]
+2026-03-12 18:50:07.654 [info] > git blame --root --incremental 1a7d12b48f0991c0cbf1a86f0b960a2ed65adba4 -- playbook.yml [2ms]

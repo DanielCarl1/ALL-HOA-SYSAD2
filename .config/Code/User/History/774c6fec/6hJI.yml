@@ -1,0 +1,33 @@
+
+- name: Install required gateway packages
+  ansible.builtin.package:
+    name:
+      - nginx
+      - redis-server
+      - ufw
+    state: present
+    update_cache: true
+
+- name: Ensure nginx is running and enabled
+  ansible.builtin.service:
+    name: nginx
+    state: started
+    enabled: true
+
+- name: Ensure redis is running and enabled
+  ansible.builtin.service:
+    name: redis-server
+    state: started
+    enabled: true
+
+
+- name: Enable UFW
+  ansible.builtin.ufw:
+    state: enabled
+    policy: deny
+
+
+- name: Reload nginx
+  ansible.builtin.service:
+    name: nginx
+    state: reloaded

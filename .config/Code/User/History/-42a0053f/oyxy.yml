@@ -1,0 +1,16 @@
+---
+# tasks file for apache
+
+tasks: 
+
+    - name: install apache2 package
+      apt: 
+        update_cache: yes
+      when: ansible_distribution == "Ubuntu"
+
+    -  name: update repository index
+       apt:
+        update_cache: yes
+       when: ansible_distribution == "Ubuntu"
+
+    -  

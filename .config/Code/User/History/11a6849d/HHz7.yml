@@ -1,0 +1,40 @@
+---
+- name: Deploy Full Monitoring and Web Stack
+  hosts: all
+  become: yes
+  vars_files:
+    - config.yaml
+
+  tasks:
+    # --- ELASTICSEARCH SECTION ---
+    - name: Install Elasticsearch
+      hosts: elasticsearch
+      roles:
+        - elasticsearch  # You will need to create/download this role
+
+    - name: Install Logstash
+      hosts: logstash
+      roles:
+        - logstash
+
+    - name: Install Kibana
+      hosts: kibana
+      roles:
+        - kibana
+
+    # --- NAGIOS SECTION (Your existing tasks) ---
+    - name: Install Nagios Core
+      hosts: nagios
+      roles:
+        - nagios_server # Put your provided tasks in roles/nagios_server/tasks/main.yml
+
+    # --- LAMP STACK SECTION ---
+    - name: Install Web Tier (Apache + PHP)
+      hosts: webserver
+      roles:
+        - apache_php
+
+    - name: Install Database Tier (MariaDB)
+      hosts: database
+      roles:
+        - mariadb

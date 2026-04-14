@@ -1,0 +1,13 @@
+---
+- hosts: web_servers
+  become: true
+  become_user: root
+  tasks:
+    - name: copy default html file for site
+      tags: apache, apache2, httpd
+      copy:
+        src: files/default_site.html
+        dest: /var/www/html/index.html
+        owner: root
+        group: root
+        mode: 0644

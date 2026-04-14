@@ -1,0 +1,41 @@
+---
+# tasks Nagios role
+
+- name: Install Nagios on Debian/Ubuntu
+  apt:
+    name: nagios4
+    state: present
+    update_cache: yes
+  when: ansible_os_family == "Debian"
+
+- name: Install EPEL repository
+  dnf:
+    name: epel-release
+    state: present
+  when: ansible_os_family == "RedHat"
+
+- name: Enable CRB repository  
+  command: dnf config-manager --set-enabled crb
+  when: ansible_os_family == "RedHat"
+
+- name: Install Nagios on RedHat/CentOS - Complete packages
+  dnf:
+    name:
+      - nagios
+      - nagios-plugins-all
+      - nagios-plugins-nrpe
+      - nagios-plugins-perl
+      - nagios-plugins-dns
+      - nagios-plugins-disk
+      - nagios-plugins-load
+      - nagios-plugins-ping
+      - nagios-plugins-procs
+      - nagios-plugins-swap
+      - nagios-plugins-users
+      - nagios-plugins-http
+      - nagios-plugins-ssh
+      - httpd
+      - php
+    state: present
+    update_cache: yes
+  when: ansible_os_family == "RedHat"

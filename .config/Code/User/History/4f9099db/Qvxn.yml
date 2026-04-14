@@ -1,0 +1,93 @@
+---
+- name: prelim exam mn
+  hosts: all
+  become: true
+  vars_files:
+    - config.yaml
+
+  vars:
+    default_motd: Ansible Managed node carino daniel
+    mariadb_root_password: 12345
+    mariadb_db: one_inptdb
+    mariadb_table: carino d
+
+  tasks:
+    - name: Update apt cache
+      apt:
+        update_cache: yes
+
+    - name: Installing Python3 and pip3
+      apt:
+        name:
+          - python3
+          - python3-pip
+        state: latest
+
+    - name: setting python to be default
+      alternatives:
+        name: python
+        path: /usr/bin/python3
+
+    - name: setting pip3 as default pip
+      alternatives:
+        name: pip
+        path: /usr/bin/pip3
+
+    - name: installing openjdk
+      apt:
+        name: openjdk-11-jdk
+        state: present
+
+    - name: installing mariadb
+      apt:
+        name:
+          - mariadb-server
+          - mariadb-client
+          - python3-pymysql
+        state: present
+
+    - name: maria checking status
+      service:
+        name: mariadb
+        state: started
+        enabled: yes
+
+   
+
+    - name: creating a db in maria
+      mysql_db:
+        name: one_inptdb
+        login_user: daniel
+        login_password: 12345
+        state: present
+
+    - name: creating the table
+      mysql_query:
+        login_user: daniel
+        login_password: 12345
+        db: one_inptdb
+        query: >
+          CREATE TABLE IF NOT EXISTS {{ one_inptdb }} (
+            id INT PRIMARY KEY AUTO_INCREMENT,
+            name VARCHAR(50)
+          );
+
+    - name: inserting a record to the table
+      mysql_query:
+        login_user: daniel
+        login_password: 12345
+        db: one_inptdb
+        query: >
+          INSERT INTO {{ one_inptdb }} (danielto)
+          VALUES ('AnsibleUser');
+
+    - name: MOTD
+      copy:
+        dest: /etc/motd
+        content: "welcome to carino manage node"
+
+    - name: Create user from config.yaml
+      user:
+        name: daniel
+        state: present
+        shell: /bin/bash

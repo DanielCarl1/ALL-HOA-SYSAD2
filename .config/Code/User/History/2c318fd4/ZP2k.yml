@@ -1,0 +1,6 @@
+---
+- name: restart nagios
+  systemd:
+    name: nagios
+    state: restarted
+  become: yes

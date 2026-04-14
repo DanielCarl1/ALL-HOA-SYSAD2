@@ -1,0 +1,11 @@
+2026-03-12 18:34:54.514 [info] Extension host with pid 2782 started
+2026-03-12 18:34:54.514 [info] Skipping acquiring lock for /home/daniel/.config/Code/User/workspaceStorage/cd85544fa31f157ee3aa264d22afde12.
+2026-03-12 18:34:54.827 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-03-12 18:34:54.872 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-03-12 18:34:55.140 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-03-12 18:34:55.167 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-03-12 18:34:55.279 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-03-12 18:34:55.358 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-03-12 18:34:55.603 [info] Eager extensions activated
+2026-03-12 18:34:55.659 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-03-12 18:34:55.661 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'

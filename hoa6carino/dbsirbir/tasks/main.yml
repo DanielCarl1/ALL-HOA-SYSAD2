@@ -1,0 +1,6 @@
+---
+# tasks file for dbsirbir
+- name: mariadb install
+  apt:
+    name: mariadb-server 
+    state: latest

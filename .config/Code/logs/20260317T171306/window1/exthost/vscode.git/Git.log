@@ -1,0 +1,199 @@
+2026-03-17 17:13:10.013 [info] [main] Log level: Info
+2026-03-17 17:13:10.013 [info] [main] Validating found git in: "git"
+2026-03-17 17:13:10.013 [info] [main] Using git "2.43.0" from "git"
+2026-03-17 17:13:10.013 [info] [Model][doInitialScan] Initial repository scan started
+2026-03-17 17:13:10.013 [info] > git rev-parse --show-toplevel [33ms]
+2026-03-17 17:13:10.013 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [12ms]
+2026-03-17 17:13:10.013 [info] [Model][openRepository] Opened repository (path): /home/daniel/MIDTERMEXAM
+2026-03-17 17:13:10.013 [info] [Model][openRepository] Opened repository (real path): /home/daniel/MIDTERMEXAM
+2026-03-17 17:13:10.013 [info] [Model][openRepository] Opened repository (kind): repository
+2026-03-17 17:13:10.013 [info] > git rev-parse --show-toplevel [2ms]
+2026-03-17 17:13:10.013 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-03-17 17:13:10.013 [info] > git config --get commit.template [14ms]
+2026-03-17 17:13:10.013 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [5ms]
+2026-03-17 17:13:10.013 [info] > git status -z -uall [41ms]
+2026-03-17 17:13:10.013 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [38ms]
+2026-03-17 17:13:10.017 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [33ms]
+2026-03-17 17:13:10.042 [info] > git config --get --local branch.master.vscode-merge-base [22ms]
+2026-03-17 17:13:10.043 [warning] [Git][config] git config failed: Failed to execute git
+2026-03-17 17:13:10.048 [info] > git config --get commit.template [32ms]
+2026-03-17 17:13:10.059 [info] > git reflog master --grep-reflog=branch: Created from *. [11ms]
+2026-03-17 17:13:10.098 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [33ms]
+2026-03-17 17:13:10.098 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2026-03-17 17:13:10.098 [warning] [Repository][getDefaultBranch] Failed to get default branch details: Failed to execute git.
+2026-03-17 17:13:10.100 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [4ms]
+2026-03-17 17:13:10.108 [info] > git status -z -uall [4ms]
+2026-03-17 17:13:10.108 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2026-03-17 17:13:10.231 [info] > git check-ignore -v -z --stdin [1ms]
+2026-03-17 17:13:10.247 [info] > git show --textconv :playbook.yml [5ms]
+2026-03-17 17:13:10.248 [info] > git ls-files --stage -- playbook.yml [3ms]
+2026-03-17 17:13:10.251 [info] > git cat-file -s 0a6b10c221a0c9e8c2e70381ec6791041456c981 [1ms]
+2026-03-17 17:13:10.416 [info] > git blame --root --incremental 1a7d12b48f0991c0cbf1a86f0b960a2ed65adba4 -- playbook.yml [5ms]
+2026-03-17 17:13:10.519 [info] > git check-ignore -v -z --stdin [2ms]
+2026-03-17 17:14:02.240 [info] [main] Log level: Info
+2026-03-17 17:14:02.240 [info] [main] Validating found git in: "git"
+2026-03-17 17:14:02.240 [info] [main] Using git "2.43.0" from "git"
+2026-03-17 17:14:02.240 [info] [Model][doInitialScan] Initial repository scan started
+2026-03-17 17:14:02.240 [info] > git rev-parse --show-toplevel [10ms]
+2026-03-17 17:14:02.240 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [6ms]
+2026-03-17 17:14:02.240 [info] [Model][openRepository] Opened repository (path): /home/daniel/DOCKER
+2026-03-17 17:14:02.240 [info] [Model][openRepository] Opened repository (real path): /home/daniel/DOCKER
+2026-03-17 17:14:02.240 [info] [Model][openRepository] Opened repository (kind): repository
+2026-03-17 17:14:02.240 [info] > git rev-parse --show-toplevel [4ms]
+2026-03-17 17:14:02.240 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-03-17 17:14:02.240 [info] > git config --get commit.template [13ms]
+2026-03-17 17:14:02.240 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2026-03-17 17:14:02.240 [info] > git status -z -uall [8ms]
+2026-03-17 17:14:02.240 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-03-17 17:14:02.240 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [4ms]
+2026-03-17 17:14:02.240 [info] > git config --get --local branch.master.vscode-merge-base [63ms]
+2026-03-17 17:14:02.240 [warning] [Git][config] git config failed: Failed to execute git
+2026-03-17 17:14:02.241 [info] > git reflog master --grep-reflog=branch: Created from *. [28ms]
+2026-03-17 17:14:02.259 [info] > git config --get commit.template [52ms]
+2026-03-17 17:14:02.288 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [29ms]
+2026-03-17 17:14:02.288 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2026-03-17 17:14:02.288 [warning] [Repository][getDefaultBranch] Failed to get default branch details: Failed to execute git.
+2026-03-17 17:14:02.315 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2026-03-17 17:14:02.328 [info] > git status -z -uall [11ms]
+2026-03-17 17:14:02.337 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [10ms]
+2026-03-17 17:14:02.642 [info] > git check-ignore -v -z --stdin [1ms]
+2026-03-17 17:14:03.897 [info] > git check-ignore -v -z --stdin [1ms]
+2026-03-17 17:14:04.806 [info] > git check-ignore -v -z --stdin [1ms]
+2026-03-17 17:14:05.488 [info] > git check-ignore -v -z --stdin [2ms]
+2026-03-17 17:14:06.075 [info] > git check-ignore -v -z --stdin [1ms]
+2026-03-17 17:14:07.312 [info] > git check-ignore -v -z --stdin [1ms]
+2026-03-17 17:14:08.384 [info] > git check-ignore -v -z --stdin [1ms]
+2026-03-17 17:14:08.394 [info] > git show --textconv :nagios/tests/test.yml [4ms]
+2026-03-17 17:14:08.395 [info] > git ls-files --stage -- nagios/tests/test.yml [1ms]
+2026-03-17 17:14:08.400 [info] > git cat-file -s 75bfebc37b0bf8c43fbc7b8ffd302937ffe6d5da [1ms]
+2026-03-17 17:14:08.868 [info] > git check-ignore -v -z --stdin [2ms]
+2026-03-17 17:14:08.881 [info] > git ls-files --stage -- nagios/tests/inventory [1ms]
+2026-03-17 17:14:08.883 [info] > git show --textconv :nagios/tests/inventory [7ms]
+2026-03-17 17:14:08.884 [info] > git cat-file -s 878877b0776c44f55fc4e458f70840f31da5bb01 [1ms]
+2026-03-17 17:14:11.020 [info] > git check-ignore -v -z --stdin [1ms]
+2026-03-17 17:14:11.029 [info] > git show --textconv :nagios/tasks/main.yml [4ms]
+2026-03-17 17:14:11.030 [info] > git ls-files --stage -- nagios/tasks/main.yml [1ms]
+2026-03-17 17:14:11.036 [info] > git cat-file -s a4c8c4dacedd37eac00c1aeff60b5042744a1be0 [1ms]
+2026-03-17 17:14:11.614 [info] > git blame --root --incremental 1a7d12b48f0991c0cbf1a86f0b960a2ed65adba4 -- nagios/tasks/main.yml [1ms]
+2026-03-17 17:14:14.069 [info] > git check-ignore -v -z --stdin [1ms]
+2026-03-17 17:14:17.939 [info] > git check-ignore -v -z --stdin [1ms]
+2026-03-17 17:14:17.950 [info] > git show --textconv :nagios/meta/main.yml [4ms]
+2026-03-17 17:14:17.950 [info] > git ls-files --stage -- nagios/meta/main.yml [0ms]
+2026-03-17 17:14:17.953 [info] > git cat-file -s c572acc9f8b466bea50f2799b0ca1956418b862c [1ms]
+2026-03-17 17:14:18.184 [info] > git blame --root --incremental 1a7d12b48f0991c0cbf1a86f0b960a2ed65adba4 -- nagios/meta/main.yml [2ms]
+2026-03-17 17:14:19.268 [info] > git check-ignore -v -z --stdin [2ms]
+2026-03-17 17:14:22.292 [info] > git check-ignore -v -z --stdin [2ms]
+2026-03-17 17:14:24.739 [info] > git check-ignore -v -z --stdin [1ms]
+2026-03-17 17:14:24.747 [info] > git show --textconv :nagios/handlers/main.yml [4ms]
+2026-03-17 17:14:24.748 [info] > git ls-files --stage -- nagios/handlers/main.yml [1ms]
+2026-03-17 17:14:24.753 [info] > git cat-file -s ab143e23c934a1a2e3765318734a27c20d354c85 [2ms]
+2026-03-17 17:14:45.503 [info] > git check-ignore -v -z --stdin [1ms]
+2026-03-17 17:14:45.512 [info] > git ls-files --stage -- nagios/handlers/main.yml [0ms]
+2026-03-17 17:14:45.514 [info] > git show --textconv :nagios/handlers/main.yml [6ms]
+2026-03-17 17:14:45.515 [info] > git cat-file -s ab143e23c934a1a2e3765318734a27c20d354c85 [1ms]
+2026-03-17 17:14:48.856 [info] > git check-ignore -v -z --stdin [3ms]
+2026-03-17 17:14:48.874 [info] > git show --textconv :nagios/meta/main.yml [13ms]
+2026-03-17 17:14:48.874 [info] > git ls-files --stage -- nagios/meta/main.yml [1ms]
+2026-03-17 17:14:48.878 [info] > git cat-file -s c572acc9f8b466bea50f2799b0ca1956418b862c [1ms]
+2026-03-17 17:14:49.800 [info] > git check-ignore -v -z --stdin [1ms]
+2026-03-17 17:14:49.807 [info] > git show --textconv :nagios/tasks/main.yml [3ms]
+2026-03-17 17:14:49.808 [info] > git ls-files --stage -- nagios/tasks/main.yml [1ms]
+2026-03-17 17:14:49.811 [info] > git cat-file -s a4c8c4dacedd37eac00c1aeff60b5042744a1be0 [1ms]
+2026-03-17 17:14:59.254 [info] > git check-ignore -v -z --stdin [1ms]
+2026-03-17 17:14:59.261 [info] > git show --textconv :INDEXHTML [3ms]
+2026-03-17 17:14:59.265 [info] > git ls-files --stage -- INDEXHTML [4ms]
+2026-03-17 17:14:59.269 [info] > git hash-object -t tree /dev/null [4ms]
+2026-03-17 17:14:59.269 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/daniel/DOCKER/INDEXHTML.git?%7B%22path%22%3A%22%2Fhome%2Fdaniel%2FDOCKER%2FINDEXHTML%22%2C%22ref%22%3A%22%22%7D
+2026-03-17 17:14:59.270 [info] > git hash-object -t tree /dev/null [1ms]
+2026-03-17 17:14:59.270 [warning] [GitFileSystemProvider][stat] File not found - git:/home/daniel/DOCKER/INDEXHTML.git?%7B%22path%22%3A%22%2Fhome%2Fdaniel%2FDOCKER%2FINDEXHTML%22%2C%22ref%22%3A%22%22%7D
+2026-03-17 17:14:59.544 [info] > git check-ignore -v -z --stdin [1ms]
+2026-03-17 17:15:00.094 [info] > git config --get commit.template [3ms]
+2026-03-17 17:15:00.094 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2026-03-17 17:15:00.111 [info] > git status -z -uall [14ms]
+2026-03-17 17:15:00.112 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-03-17 17:15:13.788 [info] > git check-ignore -v -z --stdin [2ms]
+2026-03-17 17:15:13.817 [info] > git show --textconv :index.html [3ms]
+2026-03-17 17:15:13.818 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/daniel/DOCKER/index.html.git?%7B%22path%22%3A%22%2Fhome%2Fdaniel%2FDOCKER%2Findex.html%22%2C%22ref%22%3A%22%22%7D
+2026-03-17 17:15:13.823 [info] > git ls-files --stage -- index.html [1ms]
+2026-03-17 17:15:13.823 [warning] [GitFileSystemProvider][stat] File not found - git:/home/daniel/DOCKER/index.html.git?%7B%22path%22%3A%22%2Fhome%2Fdaniel%2FDOCKER%2Findex.html%22%2C%22ref%22%3A%22%22%7D
+2026-03-17 17:15:14.060 [info] > git check-ignore -v -z --stdin [1ms]
+2026-03-17 17:15:14.737 [info] > git config --get commit.template [3ms]
+2026-03-17 17:15:14.738 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2026-03-17 17:15:14.744 [info] > git status -z -uall [3ms]
+2026-03-17 17:15:14.745 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2026-03-17 17:15:19.172 [info] > git check-ignore -v -z --stdin [1ms]
+2026-03-17 17:15:19.180 [info] > git show --textconv :dockerfile [3ms]
+2026-03-17 17:15:19.181 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/daniel/DOCKER/dockerfile.git?%7B%22path%22%3A%22%2Fhome%2Fdaniel%2FDOCKER%2Fdockerfile%22%2C%22ref%22%3A%22%22%7D
+2026-03-17 17:15:19.181 [info] > git ls-files --stage -- dockerfile [1ms]
+2026-03-17 17:15:19.182 [warning] [GitFileSystemProvider][stat] File not found - git:/home/daniel/DOCKER/dockerfile.git?%7B%22path%22%3A%22%2Fhome%2Fdaniel%2FDOCKER%2Fdockerfile%22%2C%22ref%22%3A%22%22%7D
+2026-03-17 17:15:19.461 [info] > git check-ignore -v -z --stdin [1ms]
+2026-03-17 17:15:20.021 [info] > git config --get commit.template [3ms]
+2026-03-17 17:15:20.021 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [0ms]
+2026-03-17 17:15:20.028 [info] > git status -z -uall [4ms]
+2026-03-17 17:15:20.028 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2026-03-17 17:15:54.260 [info] > git config --get commit.template [5ms]
+2026-03-17 17:15:54.261 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2026-03-17 17:15:54.271 [info] > git status -z -uall [7ms]
+2026-03-17 17:15:54.271 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-03-17 17:59:16.325 [info] [main] Log level: Info
+2026-03-17 17:59:16.325 [info] [main] Validating found git in: "git"
+2026-03-17 17:59:16.325 [info] [main] Using git "2.43.0" from "git"
+2026-03-17 17:59:16.325 [info] [Model][doInitialScan] Initial repository scan started
+2026-03-17 17:59:16.325 [info] > git rev-parse --show-toplevel [12ms]
+2026-03-17 17:59:16.339 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [7ms]
+2026-03-17 17:59:16.350 [info] [Model][openRepository] Opened repository (path): /home/daniel/MIDTERMEXAM
+2026-03-17 17:59:16.350 [info] [Model][openRepository] Opened repository (real path): /home/daniel/MIDTERMEXAM
+2026-03-17 17:59:16.350 [info] [Model][openRepository] Opened repository (kind): repository
+2026-03-17 17:59:16.369 [info] > git rev-parse --show-toplevel [7ms]
+2026-03-17 17:59:16.372 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-03-17 17:59:16.373 [info] > git config --get commit.template [14ms]
+2026-03-17 17:59:16.385 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [6ms]
+2026-03-17 17:59:16.433 [info] > git status -z -uall [34ms]
+2026-03-17 17:59:16.433 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [30ms]
+2026-03-17 17:59:16.475 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [32ms]
+2026-03-17 17:59:16.490 [info] > git config --get --local branch.master.vscode-merge-base [6ms]
+2026-03-17 17:59:16.490 [warning] [Git][config] git config failed: Failed to execute git
+2026-03-17 17:59:16.494 [info] > git config --get commit.template [23ms]
+2026-03-17 17:59:16.499 [info] > git reflog master --grep-reflog=branch: Created from *. [5ms]
+2026-03-17 17:59:16.514 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2026-03-17 17:59:16.534 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [30ms]
+2026-03-17 17:59:16.534 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2026-03-17 17:59:16.534 [warning] [Repository][getDefaultBranch] Failed to get default branch details: Failed to execute git.
+2026-03-17 17:59:16.595 [info] > git status -z -uall [75ms]
+2026-03-17 17:59:16.595 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [62ms]
+2026-03-17 17:59:16.853 [info] > git check-ignore -v -z --stdin [5ms]
+2026-03-17 17:59:16.876 [info] > git show --textconv :playbook.yml [15ms]
+2026-03-17 17:59:16.876 [info] > git ls-files --stage -- playbook.yml [7ms]
+2026-03-17 17:59:16.885 [info] > git cat-file -s 0a6b10c221a0c9e8c2e70381ec6791041456c981 [2ms]
+2026-03-17 17:59:17.017 [info] > git check-ignore -v -z --stdin [6ms]
+2026-03-17 17:59:17.040 [info] > git blame --root --incremental 1a7d12b48f0991c0cbf1a86f0b960a2ed65adba4 -- playbook.yml [2ms]
+2026-03-17 18:00:16.558 [info] > git config --get commit.template [8ms]
+2026-03-17 18:00:16.558 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2026-03-17 18:00:16.584 [info] > git status -z -uall [14ms]
+2026-03-17 18:00:16.584 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [6ms]
+2026-03-17 18:00:16.913 [info] > git check-ignore -v -z --stdin [1ms]
+2026-03-17 18:00:16.935 [info] > git show --textconv HEAD:playbook.yml [12ms]
+2026-03-17 18:00:16.936 [info] > git ls-tree -l HEAD -- playbook.yml [4ms]
+2026-03-17 18:00:17.636 [info] > git config --get commit.template [4ms]
+2026-03-17 18:00:17.637 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2026-03-17 18:00:17.658 [info] > git status -z -uall [18ms]
+2026-03-17 18:00:17.659 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2026-03-17 18:00:17.733 [info] > git ls-tree -l HEAD -- playbook.yml [2ms]
+2026-03-17 18:00:17.733 [info] > git ls-files --stage -- playbook.yml [7ms]
+2026-03-17 18:00:17.755 [info] > git cat-file -s 35363f67f1bfbf42eb68343462c56391bdf8f206 [7ms]
+2026-03-17 18:00:17.757 [info] > git show --textconv HEAD:playbook.yml [2ms]
+2026-03-17 18:00:17.768 [info] > git show --textconv :playbook.yml [7ms]
+2026-03-17 18:00:17.996 [info] > git check-ignore -v -z --stdin [3ms]
+2026-03-17 18:00:28.577 [info] > git config --get commit.template [2ms]
+2026-03-17 18:00:28.583 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2026-03-17 18:00:28.606 [info] > git status -z -uall [16ms]
+2026-03-17 18:00:28.607 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-03-17 18:00:28.631 [info] > git blame --root --incremental 6b96de075f2aac97a9b0d7177caecf03ac4052d3 -- playbook.yml [4ms]
+2026-03-17 18:00:29.024 [info] > git check-ignore -v -z --stdin [1ms]
+2026-03-17 18:00:29.641 [info] > git config --get commit.template [2ms]
+2026-03-17 18:00:29.660 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [4ms]
+2026-03-17 18:00:29.674 [info] > git status -z -uall [7ms]
+2026-03-17 18:00:29.675 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-03-17 18:00:29.749 [info] > git ls-files --stage -- playbook.yml [1ms]
+2026-03-17 18:00:29.756 [info] > git cat-file -s 35363f67f1bfbf42eb68343462c56391bdf8f206 [3ms]
+2026-03-17 18:00:29.781 [info] > git show --textconv :playbook.yml [2ms]

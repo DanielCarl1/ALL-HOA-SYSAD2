@@ -1,0 +1,36 @@
+---
+# tasks Nagios role
+
+- name: Install Nagios on Debian/Ubuntu
+  apt:
+    name: nagios4
+    state: present
+    update_cache: yes
+  when: ansible_os_family == "Debian"
+
+- name: Install Nagios prerequisites
+  yum:
+    name:
+      - gcc
+      - glibc
+      - gd
+      - httpd
+      - make
+    state: present
+
+- name: Download and install Nagios Core
+  get_url:
+    url: "https://github.com/Nagios/nagioscore/releases/download/4.x.x/nagios-4.x.x.tar.gz"
+    dest: "/tmp/nagios.tar.gz"
+
+- name: Extract Nagios Core
+  unarchive:
+    src: "/tmp/nagios.tar.gz"
+    dest: "/tmp"
+    remote_src: yes
+
+- name: Install Nagios Core from source
+  command: "./configure && make && make install"
+  args:
+    chdir: "/tmp/nagios"
+

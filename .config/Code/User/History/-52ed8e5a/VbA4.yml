@@ -1,0 +1,8 @@
+nagios_version: "4.5.1"
+nagios_plugins_version: "2.3.3"
+nagios_user: nagios
+nagios_group: nagcmd
+nagios_username: nagiosadmin
+nagios_password: "041798"
+web_user: "{{ 'www-data' if ansible_os_family == 'Debian' else 'apache' }}"
+apache_conf_dir: "{{ '/etc/apache2/sites-enabled' if ansible_os_family == 'Debian' else '/etc/httpd/conf.d' }}"

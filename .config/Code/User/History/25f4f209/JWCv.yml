@@ -1,0 +1,17 @@
+# /home/daniel/MIDTERMEXAM/nagios/tasks/main.yml
+- name: Ensure htpasswd.users file exists
+  file:
+    path: "/usr/local/nagios/etc/htpasswd.users"
+    state: touch
+    mode: '0640'
+    owner: "{{ nagios_user }}"
+    group: "{{ nagios_group }}"
+
+- name: Set Nagios web interface credentials
+  ansible.builtin.lineinfile:
+    path: "/usr/local/nagios/etc/htpasswd.users"
+    regexp: "^{{ nagios_username }}:"
+    line: "{{ nagios_username }}:{{ nagios_password }}"
+  no_log: true
+
+# ... Keep the rest of your tasks here ...

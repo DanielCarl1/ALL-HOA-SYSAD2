@@ -1,0 +1,6 @@
+---
+# tasks file for filesirbir
+- name: file_servers install
+  apt: 
+    name: samba
+    state: latest

@@ -1,0 +1,104 @@
+- hosts: all
+  become: true
+
+  vars:
+    nagios_version: "4.5.1" # Adjusted to a known stable release
+    nagios_plugins_version: "2.3.3"
+    nagios_user: nagios
+    nagios_group: nagcmd
+    nagios_username: nagiosadmin
+    nagios_password: "YourSecurePassword" # Use Ansible Vault in production
+    apache_service: "{{ 'apache2' if ansible_os_family == 'Debian' else 'httpd' }}"
+
+  tasks:
+    ## 1. PREPARATION
+    - name: Install essentials (Ubuntu/Debian)
+      apt:
+        name: [build-essential, apache2, php, openssl, perl, make, php-gd, libgd-dev, libapache2-mod-php, libperl-dev, libssl-dev, daemon, wget, apache2-utils, unzip]
+        state: present
+        update_cache: yes
+      when: ansible_os_family == "Debian"
+
+    - name: Install essentials (CentOS/RHEL)
+      dnf:
+        name: [gcc, glibc, glibc-common, wget, unzip, httpd, php, gd, make, net-snmp, openssl-devel, perl, perl-devel, gettext, autoconf, automake, libtool]
+        state: present
+      when: ansible_os_family == "RedHat"
+
+    - name: Create Nagios group
+      group:
+        name: "{{ nagios_group }}"
+        state: present
+
+    - name: Create Nagios user
+      user:
+        name: "{{ nagios_user }}"
+        groups: "{{ nagios_group }}"
+        system: true
+        create_home: false
+        shell: /usr/sbin/nologin
+
+    - name: Add Apache user to Nagios group
+      user:
+        name: "{{ 'www-data' if ansible_os_family == 'Debian' else 'apache' }}"
+        groups: "{{ nagios_group }}"
+        append: yes
+
+    ## 2. DOWNLOAD AND COMPILE
+    - name: Download and Extract Nagios Core
+      unarchive:
+        src: "https://assets.nagios.com/downloads/nagioscore/releases/nagios-{{ nagios_version }}.tar.gz"
+        dest: /tmp/
+        remote_src: yes
+
+    - name: Configure and Build Nagios
+      shell: |
+        ./configure --with-nagios-group={{ nagios_user }} --with-command-group={{ nagios_group }}
+        make all
+        make install
+        make install-init
+        make install-config
+        make install-commandmode
+        make install-webconf
+      args:
+        chdir: "/tmp/nagios-{{ nagios_version }}"
+        creates: /usr/local/nagios/bin/nagios
+
+    ## 3. PLUGINS
+    - name: Download and Extract Plugins
+      unarchive:
+        src: "https://nagios-plugins.org/download/nagios-plugins-{{ nagios_plugins_version }}.tar.gz"
+        dest: /tmp/
+        remote_src: yes
+
+    - name: Build Plugins
+      shell: |
+        ./configure --with-nagios-user={{ nagios_user }} --with-nagios-group={{ nagios_group }}
+        make
+        make install
+      args:
+        chdir: "/tmp/nagios-plugins-{{ nagios_plugins_version }}"
+        creates: /usr/local/nagios/libexec/check_ping
+
+    ## 4. CONFIGURATION & STARTUP
+    - name: Set Nagios web interface credentials
+      htpasswd:
+        path: /usr/local/nagios/etc/htpasswd.users
+        name: "{{ nagios_username }}"
+        password: "{{ nagios_password }}"
+        owner: "{{ nagios_user }}"
+        group: "{{ nagios_group }}"
+        mode: '0640'
+
+    - name: Verify Nagios config
+      command: /usr/local/nagios/bin/nagios -v /usr/local/nagios/etc/nagios.cfg
+      changed_when: false
+
+    - name: Start services
+      service:
+        name: "{{ item }}"
+        state: restarted
+        enabled: yes
+      loop:
+        - "{{ apache_service }}"
+        - nagios

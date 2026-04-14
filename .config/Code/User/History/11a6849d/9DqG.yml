@@ -1,0 +1,6 @@
+# /home/daniel/MIDTERMEXAM/playbook.yml
+---
+- hosts: all
+  become: true
+  roles:
+    - nagios

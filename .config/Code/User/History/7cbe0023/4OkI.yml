@@ -1,0 +1,16 @@
+---
+# tasks file for mariadb
+-  
+ 
+    - name: Install MariaDB server
+      package:
+        name: mariadb-server
+        state: present
+
+  
+    - name: Ensure MariaDB service is running
+      service:
+        name: mariadb
+        state: started
+        enabled: yes
+

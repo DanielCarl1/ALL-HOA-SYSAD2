@@ -1,0 +1,98 @@
+---
+- name: Activity - Install Elastic Stack, Nagios, and LAMP
+  hosts: server_ubu_cent
+  become: yes
+  vars_files:
+    - config.yaml
+
+  tasks:
+    - name: ELK - Setup Repository
+      when: inventory_hostname in groups['elasticsearch'] or inventory_hostname in groups['kibana'] or inventory_hostname in groups['logstash']
+      block:
+        - name: Install APT Transport HTTPS
+          apt:
+            name: apt-transport-https
+            state: present
+          when: ansible_os_family == "Debian"
+
+        - name: Add Elastic GPG Key
+          apt_key:
+            url: https://artifacts.elastic.co/GPG-KEY-elasticsearch
+            state: present
+          when: ansible_os_family == "Debian"
+
+        - name: Add Elastic Repository
+          apt_repository:
+            repo: deb https://artifacts.elastic.co/packages/8.x/apt stable main
+            state: present
+          when: ansible_os_family == "Debian"
+
+    - name: ELK - Install Elasticsearch
+      package:
+        name: elasticsearch
+        state: present
+      when: inventory_hostname in groups['elasticsearch']
+
+    - name: ELK - Start Elasticsearch
+      service:
+        name: elasticsearch
+        state: started
+        enabled: yes
+      when: inventory_hostname in groups['elasticsearch']
+
+    - name: ELK - Install Logstash
+      package:
+        name: logstash
+        state: present
+      when: inventory_hostname in groups['logstash']
+
+    - name: ELK - Install Kibana
+      when: inventory_hostname in groups['kibana']
+      block:
+        - name: Install Kibana
+          package:
+            name: kibana
+            state: present
+        - name: Configure Kibana Host
+          lineinfile:
+            path: /etc/kibana/kibana.yml
+            regexp: '^#server.host:'
+            line: 'server.host: "0.0.0.0"'
+        - name: Start Kibana
+          service:
+            name: kibana
+            state: started
+            enabled: yes
+
+    
+    - name: LAMP - Install MariaDB
+      package:
+        name: "{{ 'mariadb-server' if ansible_os_family == 'Debian' else 'mariadb-server' }}"
+        state: present
+      when: inventory_hostname in groups['lamp_db']
+
+    - name: LAMP - Start MariaDB
+      service:
+        name: mariadb
+        state: started
+        enabled: yes
+      when: inventory_hostname in groups['lamp_db']
+
+    - name: LAMP - Install Apache and PHP
+      package:
+        name: "{{ ['apache2', 'php', 'libapache2-mod-php'] if ansible_os_family == 'Debian' else ['httpd', 'php', 'php-mysqlnd'] }}"
+        state: present
+      when: inventory_hostname in groups['lamp_web']
+
+    - name: LAMP - Start Apache
+      service:
+        name: "{{ 'apache2' if ansible_os_family == 'Debian' else 'httpd' }}"
+        state: started
+        enabled: yes
+      when: inventory_hostname in groups['lamp_web']
+
+    # NAGIOS INSTALLATION
+    - name: Nagios - Execute Nagios Installation Tasks
+      include_role:
+        name: nagios
+      when: inventory_hostname in groups['nagios']

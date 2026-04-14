@@ -1,0 +1,83 @@
+---
+- name: Activity - Install Elastic Stack, Nagios, and LAMP
+  hosts: server_ubu_cent
+  become: yes
+  vars_files:
+    - config.yaml
+
+  tasks:
+    # --- ELASTIC STACK INSTALLATION ---
+    - name: ELK - Install Elasticsearch
+      when: inventory_hostname in groups['elasticsearch']
+      block:
+        - name: Add Elastic GPG Key
+          apt_key:
+            url: https://artifacts.elastic.co/GPG-KEY-elasticsearch
+            state: present
+          when: ansible_os_family == "Debian"
+        - name: Install Elasticsearch
+          package:
+            name: elasticsearch
+            state: present
+        - name: Start Elasticsearch
+          service:
+            name: elasticsearch
+            state: started
+            enabled: yes
+
+    - name: ELK - Install Logstash
+      package:
+        name: logstash
+        state: present
+      when: inventory_hostname in groups['logstash']
+
+    - name: ELK - Install Kibana
+      when: inventory_hostname in groups['kibana']
+      block:
+        - name: Install Kibana
+          package:
+            name: kibana
+            state: present
+        - name: Configure Kibana Host
+          lineinfile:
+            path: /etc/kibana/kibana.yml
+            regexp: '^#server.host:'
+            line: 'server.host: "0.0.0.0"'
+        - name: Start Kibana
+          service:
+            name: kibana
+            state: started
+            enabled: yes
+
+    # --- LAMP STACK INSTALLATION ---
+    - name: LAMP - Install MariaDB (Database Host)
+      when: inventory_hostname in groups['lamp_db']
+      block:
+        - name: Install MariaDB Server
+          package:
+            name: mariadb-server
+            state: present
+        - name: Start MariaDB
+          service:
+            name: mariadb
+            state: started
+            enabled: yes
+
+    - name: LAMP - Install Apache and PHP (Web Host)
+      when: inventory_hostname in groups['lamp_web']
+      block:
+        - name: Install Web Packages
+          package:
+            name: "{{ ['apache2', 'php', 'libapache2-mod-php'] if ansible_os_family == 'Debian' else ['httpd', 'php'] }}"
+            state: present
+        - name: Start Apache
+          service:
+            name: "{{ 'apache2' if ansible_os_family == 'Debian' else 'httpd' }}"
+            state: started
+            enabled: yes
+
+    # --- NAGIOS INSTALLATION (Calling your role) ---
+    - name: Nagios - Execute Nagios Installation Tasks
+      include_role:
+        name: nagios
+      when: inventory_hostname in groups['nagios']

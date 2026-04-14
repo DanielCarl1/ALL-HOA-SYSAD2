@@ -1,0 +1,18 @@
+2026-03-17 17:13:07.843 [info] Started local extension host with pid 6886.
+2026-03-17 17:13:10.152 [info] MCP Registry configured: https://api.mcp.github.com
+2026-03-17 17:13:10.320 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-03-17 17:13:10.910 [info] [perf] Render performance baseline is 16ms
+2026-03-17 17:13:11.549 [error] Failed to fetch MCP registry providers Server returned 404
+2026-03-17 17:14:00.145 [warning] [backup tracker] suspended, ignoring dirty change event file:///home/daniel/MIDTERMEXAM/nagios/tasks/main.yml 
+2026-03-17 17:14:00.926 [info] Started local extension host with pid 7187.
+2026-03-17 17:14:01.026 [info] MCP Registry configured: https://api.mcp.github.com
+2026-03-17 17:14:02.077 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-03-17 17:14:03.534 [info] [perf] Render performance baseline is 14ms
+2026-03-17 17:14:03.603 [error] Failed to fetch MCP registry providers Server returned 404
+2026-03-17 17:59:13.463 [warning] [backup tracker] suspended, ignoring dirty change event file:///home/daniel/DOCKER/nagios/tasks/main.yml 
+2026-03-17 17:59:14.584 [info] Started local extension host with pid 8636.
+2026-03-17 17:59:17.195 [info] MCP Registry configured: https://api.mcp.github.com
+2026-03-17 17:59:17.283 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-03-17 17:59:17.883 [info] [perf] Render performance baseline is 19ms
+2026-03-17 17:59:18.337 [error] Failed to fetch MCP registry providers Server returned 404
+2026-03-17 18:00:28.831 [error] An unknown error occurred. Please consult the log for more details.

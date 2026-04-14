@@ -1,0 +1,11 @@
+---
+# tasks file for mariadb
+
+    - name: Install MariaDB
+      apt:
+      package:
+        name: mariadb-server
+        state: present
+
+
+

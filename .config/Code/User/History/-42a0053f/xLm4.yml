@@ -1,0 +1,6 @@
+---
+# tasks file for apache
+
+  - name: install apache2 package
+    apt:
+       name: apache2

@@ -1,0 +1,9 @@
+---
+# tasks file for mariadb
+
+    - name: Install MariaDB packages
+      package:
+        name:
+          - mariadb-server
+
+

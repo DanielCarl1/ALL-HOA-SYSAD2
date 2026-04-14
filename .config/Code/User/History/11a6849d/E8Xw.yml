@@ -1,0 +1,5 @@
+---
+- hosts: server_ubu_cent
+  become: true
+  roles:
+    - nagios

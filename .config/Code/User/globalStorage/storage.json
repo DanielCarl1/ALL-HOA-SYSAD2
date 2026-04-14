@@ -1,0 +1,135 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "c5c707f1e4a100bc27fca635fed69a0d538721b326df4d019929e1aa613f9d9d",
+    "telemetry.devDeviceId": "1263b562-2f1d-4870-94ae-bacbdefb3499",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///home/daniel/MIDTERMEXAM"
+            },
+            {
+                "folderUri": "file:///home/daniel"
+            }
+        ],
+        "emptyWindows": []
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/daniel/carino12": "__default__profile__",
+            "file:///home/daniel/CARINO_PrelimExam": "__default__profile__",
+            "file:///home/daniel/carino12/apache": "__default__profile__",
+            "file:///home/daniel/carino12/sysadroles": "__default__profile__",
+            "file:///home/daniel/targeting": "__default__profile__",
+            "file:///home/daniel/hoa6carino": "__default__profile__",
+            "file:///home/daniel/hoa8car": "__default__profile__",
+            "file:///home/daniel/hoa8carino": "__default__profile__",
+            "file:///home/daniel/MIDTERMEXAM": "__default__profile__",
+            "file:///home/daniel/MIDTERMEXAMSYS": "__default__profile__",
+            "file:///home/daniel/DOCKER": "__default__profile__",
+            "file:///home/daniel": "__default__profile__"
+        },
+        "emptyWindows": {}
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#1f1f1f",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#cccccc",
+            "background": "#1f1f1f",
+            "editorBackground": "#1f1f1f",
+            "titleBarBackground": "#181818",
+            "titleBarBorder": "#2b2b2b",
+            "activityBarBackground": "#181818",
+            "activityBarBorder": "#2b2b2b",
+            "sideBarBackground": "#181818",
+            "sideBarBorder": "#2b2b2b",
+            "statusBarBackground": "#181818",
+            "statusBarBorder": "#2b2b2b",
+            "statusBarNoFolderBackground": "#1f1f1f"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 48,
+            "sideBarWidth": 300,
+            "auxiliaryBarWidth": 300,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///home/daniel",
+            "backupPath": "/home/daniel/.config/Code/Backups/f53b3fe321d2d0f6c98b8fd9ebdb5e8b",
+            "uiState": {
+                "mode": 0,
+                "x": 0,
+                "y": 0,
+                "width": 1200,
+                "height": 576
+            }
+        },
+        "openedWindows": []
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 300,
+            "auxiliaryBarWidth": 300,
+            "workspaces": {
+                "e8211ef18965f79b00d0cff113e3f0a1": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "171edb45bac49c3ec1ad17c027e7651e": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "d8d991f58d971c06f5480ca15bf15bd0": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "36508fbfa9df69ffa00ea860121ff4b0": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "1f7db777b5f76c5a818d17006444d0c5": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "4666e496d0a3f3136c62cd21285b53e4": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "dd1a74a90e0e82be7ec6068c5cf4db8a": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "aeda1bddbe2dc1fa29ebbb2d3faea596": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "cd85544fa31f157ee3aa264d22afde12": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "0945c752b3a4dcae211469f20b24bcf6": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "28abff705bb6c186e15666a4a774afde": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "40943366bba84ab56bf0d25c2b3b1f29": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,26 @@
+- hosts: all
+  become: true
+  tasks:
+    - name: Update apt cache
+      ansible.builtin.apt:
+        update_cache: true
+
+    - name: Install nginx, redis-server, ufw
+      ansible.builtin.package:
+        name:
+          - nginx
+          - redis-server
+          - ufw
+        state: present
+
+    - name: Ensure nginx is running and enabled
+      ansible.builtin.service:
+        name: nginx
+        state: started
+        enabled: true
+
+    - name: Ensure redis is running and enabled
+      ansible.builtin.service:
+        name: redis-server
+        state: started
+        enabled: true

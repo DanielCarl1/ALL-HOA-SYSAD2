@@ -1,0 +1,626 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///home/daniel/Downloads/code_1.107.1-1765982436_amd64.deb" added="2026-01-06T09:11:54.945344Z" modified="2026-01-06T09:11:54.945348Z" visited="2026-01-06T09:11:54.945345Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/vnd.debian.binary-package"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;/snap/bin/snap-store %U&apos;" modified="2026-01-06T09:11:54.945346Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/new.yml" added="2026-01-06T09:33:24.815390Z" modified="2026-01-06T09:33:24.815394Z" visited="2026-01-06T09:33:24.815391Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/yaml"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-01-06T09:33:24.815392Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/invenory.ini" added="2026-01-06T09:38:33.899695Z" modified="2026-01-06T09:38:33.899698Z" visited="2026-01-06T09:38:33.899695Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-01-06T09:38:33.899696Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/ansible.cfg" added="2026-01-06T09:40:27.008955Z" modified="2026-01-06T09:40:27.008959Z" visited="2026-01-06T09:40:27.008956Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-01-06T09:40:27.008957Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/new.yml" added="2026-01-06T10:11:07.497143Z" modified="2026-01-06T10:11:07.497146Z" visited="2026-01-06T10:11:07.497143Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/yaml"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-01-06T10:11:07.497144Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/install_mariadb.yml" added="2026-01-06T10:25:05.533628Z" modified="2026-02-10T09:38:08.026749Z" visited="2026-01-06T10:25:05.533629Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/yaml"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-01-06T10:25:05.533630Z" count="1"/>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-02-10T09:38:08.026745Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/install_apache.yml" added="2026-01-08T09:00:22.959753Z" modified="2026-02-12T09:42:44.778880Z" visited="2026-01-08T09:00:22.959754Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/yaml"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-01-08T09:00:22.959756Z" count="1"/>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-02-12T09:42:44.778877Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12" added="2026-01-08T09:27:29.674911Z" modified="2026-01-08T09:27:29.674914Z" visited="2026-01-08T09:27:29.674912Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-01-08T09:27:29.674913Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/ssh%20key%20ko" added="2026-01-08T10:51:12.289521Z" modified="2026-01-15T10:32:19.118048Z" visited="2026-01-08T10:51:12.289522Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-01-15T10:32:19.118046Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/install_git.yml" added="2026-01-13T09:58:48.172741Z" modified="2026-01-13T09:58:48.172744Z" visited="2026-01-13T09:58:48.172742Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/yaml"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-01-13T09:58:48.172743Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/github.com" added="2026-01-15T10:33:36.198567Z" modified="2026-01-15T10:33:36.198570Z" visited="2026-01-15T10:33:36.198567Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-01-15T10:33:36.198569Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/gateway.yml" added="2026-01-27T09:39:46.076816Z" modified="2026-01-27T09:39:46.077724Z" visited="2026-01-27T09:39:46.076817Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/yaml"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-01-27T09:39:46.077721Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/CARINO_PrelimExam/README.md" added="2026-01-29T09:20:07.353108Z" modified="2026-01-29T09:20:07.353111Z" visited="2026-01-29T09:20:07.353109Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-01-29T09:20:07.353110Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/CARINO_PrelimExam" added="2026-01-29T09:20:18.976268Z" modified="2026-01-29T09:20:18.976271Z" visited="2026-01-29T09:20:18.976269Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-01-29T09:20:18.976269Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/apache" added="2026-02-10T08:54:24.977886Z" modified="2026-02-12T08:57:52.242346Z" visited="2026-02-10T08:54:24.977887Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-02-12T08:57:52.242345Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/CPE232_CARINO/install_apache.yml" added="2026-02-10T09:27:51.200545Z" modified="2026-02-10T10:08:44.708518Z" visited="2026-02-10T09:27:51.200546Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/yaml"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-02-10T10:08:44.708514Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/Sysad2carino/install_apache.yml" added="2026-02-10T09:28:07.099231Z" modified="2026-02-10T09:29:10.818666Z" visited="2026-02-10T09:28:07.099232Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/yaml"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-02-10T09:29:10.818664Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/CARINO_PrelimExam/ansible.cfg" added="2026-02-10T09:28:24.145239Z" modified="2026-02-10T09:28:24.145243Z" visited="2026-02-10T09:28:24.145239Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-02-10T09:28:24.145241Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/install_gateway.yml" added="2026-02-10T09:28:56.002881Z" modified="2026-02-12T09:42:37.790287Z" visited="2026-02-10T09:28:56.002882Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/yaml"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-02-12T09:42:37.790284Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/Sysad2carino/install_git.yml" added="2026-02-10T09:29:13.742745Z" modified="2026-02-10T09:29:13.742750Z" visited="2026-02-10T09:29:13.742746Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/yaml"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-02-10T09:29:13.742747Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/Sysad2carino/install_mariadb.yml" added="2026-02-10T09:29:17.250717Z" modified="2026-02-10T09:29:17.250721Z" visited="2026-02-10T09:29:17.250718Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/yaml"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-02-10T09:29:17.250719Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/CARINO_PrelimExam/playbook.yml" added="2026-02-10T09:30:01.945670Z" modified="2026-02-10T10:22:28.037026Z" visited="2026-02-10T09:30:01.945671Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/yaml"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-02-10T10:22:28.037022Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/apache/tests/test.yml" added="2026-02-10T09:39:08.610380Z" modified="2026-02-10T09:58:24.233069Z" visited="2026-02-10T09:39:08.610380Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/yaml"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-02-10T09:58:24.233065Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/apache/apache2%20install/main.yml" added="2026-02-10T09:46:01.399364Z" modified="2026-02-10T09:55:50.282574Z" visited="2026-02-10T09:46:01.399365Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/yaml"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-02-10T09:55:50.282570Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/ansible.cfg" added="2026-02-10T09:51:34.056962Z" modified="2026-02-12T09:42:06.471486Z" visited="2026-02-10T09:51:34.056963Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-02-12T09:42:06.471484Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/sysadroles" added="2026-02-10T09:55:18.590543Z" modified="2026-02-12T08:57:31.404429Z" visited="2026-02-10T09:55:18.590543Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-02-12T08:57:31.404428Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/inventory.ini" added="2026-02-10T09:57:34.741477Z" modified="2026-02-12T09:41:47.722019Z" visited="2026-02-10T09:57:34.741478Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-02-12T09:41:47.722018Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/apache/apache2%20repo%20update%20ubuntu/main.yml" added="2026-02-10T09:59:34.140680Z" modified="2026-02-10T09:59:34.140685Z" visited="2026-02-10T09:59:34.140681Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/yaml"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-02-10T09:59:34.140683Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/apache/mariadb/main.yml" added="2026-02-10T10:01:36.039166Z" modified="2026-02-10T10:10:34.606428Z" visited="2026-02-10T10:01:36.039167Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/yaml"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-02-10T10:10:34.606424Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/sysadroles/ansible.cfg" added="2026-02-10T10:18:20.653757Z" modified="2026-02-10T10:18:20.653762Z" visited="2026-02-10T10:18:20.653758Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-02-10T10:18:20.653760Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/sysadroles/install_apache.yml" added="2026-02-10T10:18:42.684362Z" modified="2026-02-10T10:18:42.684367Z" visited="2026-02-10T10:18:42.684363Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/yaml"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-02-10T10:18:42.684364Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/inventory.cfg" added="2026-02-12T09:42:33.961325Z" modified="2026-02-12T09:42:33.961330Z" visited="2026-02-12T09:42:33.961326Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-zerosize"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-02-12T09:42:33.961328Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/targeting" added="2026-02-12T09:42:57.632068Z" modified="2026-02-12T09:42:57.632071Z" visited="2026-02-12T09:42:57.632068Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-02-12T09:42:57.632069Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/hoa6carino" added="2026-02-12T11:08:24.376261Z" modified="2026-03-03T09:19:07.020344Z" visited="2026-02-12T11:08:24.376261Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-03-03T09:19:07.020342Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/Pictures/Screenshots/Screenshot%20from%202026-02-26%2017-34-37.png" added="2026-02-26T09:34:37.286732Z" modified="2026-02-26T09:34:41.791532Z" visited="2026-02-26T09:34:37.286733Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-02-26T09:34:37.286733Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-02-26T09:34:41.791530Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/Pictures/Screenshots/Screenshot%20from%202026-02-26%2017-38-00.png" added="2026-02-26T09:38:00.523133Z" modified="2026-02-26T09:38:00.523135Z" visited="2026-02-26T09:38:00.523133Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-02-26T09:38:00.523133Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/Pictures/Screenshots/Screenshot%20from%202026-02-26%2017-40-30.png" added="2026-02-26T09:40:30.950179Z" modified="2026-02-26T09:40:30.950187Z" visited="2026-02-26T09:40:30.950180Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-02-26T09:40:30.950183Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/Pictures/Screenshots/Screenshot%20from%202026-02-26%2018-43-25.png" added="2026-02-26T10:43:25.383189Z" modified="2026-02-26T10:43:25.383191Z" visited="2026-02-26T10:43:25.383190Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-02-26T10:43:25.383190Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/hoa8car" added="2026-03-03T09:06:38.127282Z" modified="2026-03-03T09:06:38.127285Z" visited="2026-03-03T09:06:38.127283Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-03-03T09:06:38.127284Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/hoa6carino/ansible.cfg" added="2026-03-03T09:09:00.499549Z" modified="2026-03-03T09:09:00.499629Z" visited="2026-03-03T09:09:00.499550Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-03-03T09:09:00.499552Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/hoa6carino/inventory.ini" added="2026-03-03T09:09:18.900584Z" modified="2026-03-03T09:09:18.900588Z" visited="2026-03-03T09:09:18.900584Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-03-03T09:09:18.900586Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/hoa6carino/site.yml" added="2026-03-03T09:09:41.170640Z" modified="2026-03-03T09:09:41.170644Z" visited="2026-03-03T09:09:41.170641Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/yaml"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-03-03T09:09:41.170642Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/hoa8carino" added="2026-03-03T09:20:01.192678Z" modified="2026-03-03T09:20:01.192681Z" visited="2026-03-03T09:20:01.192678Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-03-03T09:20:01.192679Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/MIDTERMEXAM" added="2026-03-12T08:43:09.281918Z" modified="2026-03-17T09:59:10.321191Z" visited="2026-03-12T08:43:09.281918Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-03-17T09:59:10.321189Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/MIDTERMEXAMSYS" added="2026-03-12T09:25:26.997230Z" modified="2026-03-12T09:25:26.997233Z" visited="2026-03-12T09:25:26.997231Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-03-12T09:25:26.997232Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/MIDTERMEXAM/ansible.cfg" added="2026-03-12T09:27:21.439323Z" modified="2026-03-12T09:27:21.439328Z" visited="2026-03-12T09:27:21.439323Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-03-12T09:27:21.439327Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/MIDTERMEXAM/inventory.ini" added="2026-03-12T09:27:44.160285Z" modified="2026-03-12T09:27:44.160291Z" visited="2026-03-12T09:27:44.160286Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-03-12T09:27:44.160289Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/MIDTERMEXAM/playbook.yml" added="2026-03-12T09:28:07.180916Z" modified="2026-03-12T09:28:07.180919Z" visited="2026-03-12T09:28:07.180917Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/yaml"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-03-12T09:28:07.180918Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/Pictures/Screenshots/Screenshot%20from%202026-03-12%2018-18-27.png" added="2026-03-12T10:18:27.809666Z" modified="2026-03-12T10:18:27.809668Z" visited="2026-03-12T10:18:27.809666Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-03-12T10:18:27.809666Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/Pictures/Screenshots/Screenshot%20from%202026-03-12%2018-19-28.png" added="2026-03-12T10:19:28.916523Z" modified="2026-03-12T10:19:28.916525Z" visited="2026-03-12T10:19:28.916523Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-03-12T10:19:28.916523Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/Pictures/Screenshots/Screenshot%20from%202026-03-12%2018-19-51.png" added="2026-03-12T10:19:51.317945Z" modified="2026-03-12T10:19:51.317947Z" visited="2026-03-12T10:19:51.317945Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-03-12T10:19:51.317946Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/Pictures/Screenshots/Screenshot%20from%202026-03-12%2018-20-11.png" added="2026-03-12T10:20:11.279509Z" modified="2026-03-12T10:20:11.279511Z" visited="2026-03-12T10:20:11.279510Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-03-12T10:20:11.279510Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/Pictures/Screenshots/Screenshot%20from%202026-03-12%2018-22-18.png" added="2026-03-12T10:22:18.842001Z" modified="2026-03-12T10:22:18.842002Z" visited="2026-03-12T10:22:18.842001Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-03-12T10:22:18.842001Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/Pictures/Screenshots/Screenshot%20from%202026-03-12%2018-22-40.png" added="2026-03-12T10:22:40.216864Z" modified="2026-03-12T10:22:40.216867Z" visited="2026-03-12T10:22:40.216865Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-03-12T10:22:40.216865Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/Pictures/Screenshots/Screenshot%20from%202026-03-12%2018-23-09.png" added="2026-03-12T10:23:09.494719Z" modified="2026-03-12T10:23:09.494721Z" visited="2026-03-12T10:23:09.494720Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-03-12T10:23:09.494720Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/Pictures/Screenshots/Screenshot%20from%202026-03-12%2018-23-44.png" added="2026-03-12T10:23:44.910110Z" modified="2026-03-12T10:23:44.910112Z" visited="2026-03-12T10:23:44.910110Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-03-12T10:23:44.910111Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/Pictures/Screenshots/Screenshot%20from%202026-03-12%2018-24-01.png" added="2026-03-12T10:24:01.884312Z" modified="2026-03-12T10:24:01.884313Z" visited="2026-03-12T10:24:01.884312Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-03-12T10:24:01.884312Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/Pictures/Screenshots/Screenshot%20from%202026-03-12%2018-24-59.png" added="2026-03-12T10:24:59.913599Z" modified="2026-03-12T10:24:59.913601Z" visited="2026-03-12T10:24:59.913599Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-03-12T10:24:59.913600Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/Pictures/Screenshots/Screenshot%20from%202026-03-12%2018-25-17.png" added="2026-03-12T10:25:17.957593Z" modified="2026-03-12T10:25:17.957595Z" visited="2026-03-12T10:25:17.957593Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-03-12T10:25:17.957594Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/Pictures/Screenshots/Screenshot%20from%202026-03-12%2018-25-33.png" added="2026-03-12T10:25:33.271310Z" modified="2026-03-12T10:25:33.271312Z" visited="2026-03-12T10:25:33.271310Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-03-12T10:25:33.271310Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/Pictures/Screenshots/Screenshot%20from%202026-03-12%2018-26-15.png" added="2026-03-12T10:26:15.708212Z" modified="2026-03-12T10:26:15.708215Z" visited="2026-03-12T10:26:15.708213Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-03-12T10:26:15.708213Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/DOCKER" added="2026-03-17T09:13:56.896647Z" modified="2026-03-17T09:13:56.896650Z" visited="2026-03-17T09:13:56.896647Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-03-17T09:13:56.896648Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel" added="2026-04-14T08:45:57.377011Z" modified="2026-04-14T08:45:57.377014Z" visited="2026-04-14T08:45:57.377012Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2026-04-14T08:45:57.377012Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>

@@ -1,0 +1,15 @@
+- hosts: file_servers
+  become: true
+  roles: 
+    - filesirbir
+    
+
+- hosts: web_servers
+  become: true
+  roles: 
+    - websirbir
+
+- hosts: db_servers
+  become: true
+  roles: 
+    - dbsirbir

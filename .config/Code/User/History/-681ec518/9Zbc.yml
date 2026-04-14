@@ -1,0 +1,4 @@
+- hosts: cent_server
+  remote_user: root
+  roles:
+    - nagios dl

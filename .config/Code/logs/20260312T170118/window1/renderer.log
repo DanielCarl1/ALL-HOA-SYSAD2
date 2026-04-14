@@ -1,0 +1,20 @@
+2026-03-12 17:01:19.618 [info] Started local extension host with pid 2883.
+2026-03-12 17:01:21.936 [info] MCP Registry configured: https://api.mcp.github.com
+2026-03-12 17:01:22.957 [error] Failed to fetch MCP registry providers Server returned 404
+2026-03-12 17:01:39.242 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-03-12 17:02:43.266 [info] [perf] Render performance baseline is 16ms
+2026-03-12 17:03:55.362 [error] An unknown error occurred. Please consult the log for more details.
+2026-03-12 17:21:44.990 [error] [Extension Host] (node:2883) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-03-12 17:25:27.803 [info] Started local extension host with pid 7780.
+2026-03-12 17:25:28.475 [info] MCP Registry configured: https://api.mcp.github.com
+2026-03-12 17:25:28.616 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-03-12 17:25:30.495 [info] [perf] Render performance baseline is 18ms
+2026-03-12 17:25:30.936 [error] Failed to fetch MCP registry providers Server returned 404
+2026-03-12 17:28:30.504 [error] An unknown error occurred. Please consult the log for more details.
+2026-03-12 17:29:25.127 [info] Started local extension host with pid 8533.
+2026-03-12 17:29:26.542 [info] MCP Registry configured: https://api.mcp.github.com
+2026-03-12 17:29:26.602 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-03-12 17:29:28.000 [info] [perf] Render performance baseline is 35ms
+2026-03-12 17:29:28.543 [error] Failed to fetch MCP registry providers Server returned 404
+2026-03-12 17:29:35.124 [error] An unknown error occurred. Please consult the log for more details.

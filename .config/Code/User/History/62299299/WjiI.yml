@@ -1,0 +1,29 @@
+- name: Install Nagios Core
+  hosts: all
+  become: yes
+  tasks:
+    - name: Install build dependencies
+      apt:
+        name: [build-essential, apache2, php, openssl, libgd-dev]
+        state: present
+        update_cache: yes
+      
+    - name: Download and configure Nagios
+      shell: |
+        cd /tmp
+        wget -O nagios.tar.gz https://assets.nagios.com
+        tar xzf nagios.tar.gz
+        cd nagios-4.4.6
+        ./configure --with-httpd-conf=/etc/apache2/sites-enabled
+        make all
+        make install
+        make install-config
+        make install-commandmode
+      args:
+        creates: /usr/local/nagios/bin/nagios
+
+    - name: Start Nagios
+      service:
+        name: nagios
+        state: started
+        enabled: yes

@@ -1,0 +1,68 @@
+---
+- name: Install Nagios Core
+  hosts: all
+  become: yes
+  tasks:
+    - name: Install build dependencies
+      apt:
+        name:
+          - build-essential
+          - apache2
+          - php
+          - openssl
+          - libgd-dev
+          - wget
+        state: present
+        update_cache: yes
+
+    - name: Download and configure Nagios
+      shell: |
+        cd /tmp
+        wget -O nagios.tar.gz https://assets.nagios.com/downloads/nagioscore/nagios-4.4.6.tar.gz
+        tar xzf nagios.tar.gz
+        cd nagios-4.4.6
+        ./configure --with-httpd-conf=/etc/apache2/sites-enabled
+        make all
+        make install
+        make install-config
+        make install-commandmode
+      args:
+        creates: /usr/local/nagios/bin/nagios
+
+    - name: Install Nagios web interface
+      shell: |
+        cd /tmp/nagios-4.4.6
+        make install-webconf
+      args:
+        creates: /etc/apache2/conf-enabled/nagios.conf
+
+    - name: Install Nagios plugins
+      shell: |
+        cd /tmp
+        wget -O nagios-plugins.tar.gz https://nagios-plugins.org/download/nagios-plugins-2.3.3.tar.gz
+        tar xzf nagios-plugins.tar.gz
+        cd nagios-plugins-2.3.3
+        ./configure
+        make
+        make install
+      args:
+        creates: /usr/local/nagios/libexec/check_ping
+
+    - name: Enable and start Apache
+      service:
+        name: apache2
+        state: started
+        enabled: yes
+
+    - name: Start Nagios service
+      shell: |
+        systemctl enable nagios
+        systemctl start nagios
+      args:
+        creates: /etc/systemd/system/nagios.service
+
+    - name: Ensure Nagios service is started
+      service:
+        name: nagios
+        state: started
+        enabled: yes

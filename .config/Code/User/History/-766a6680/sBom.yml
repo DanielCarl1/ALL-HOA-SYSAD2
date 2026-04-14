@@ -1,0 +1,10 @@
+---
+- hosts: localhost
+  remote_user: root
+  roles:
+    - apache2 install
+    - apache2 repo update ubuntu
+    - mariadb
+    - php support
+    - repository centos update
+    - repository ubuntu update s

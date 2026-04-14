@@ -1,0 +1,7 @@
+---
+# tasks/main.yml for Nagios role
+
+- name: Install Nagios Core
+  apt:
+    name: nagios
+    state: present

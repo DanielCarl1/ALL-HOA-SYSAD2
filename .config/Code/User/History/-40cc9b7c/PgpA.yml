@@ -1,0 +1,174 @@
+---
+- name: Deploy Infrastructure Stack
+  hosts: all
+  become: yes
+  vars_files:
+    - config.yaml
+
+  tasks:
+    # --- ELASTICSEARCH PLAY ---
+    - name: Install Elasticsearch
+      when: inventory_hostname in groups['elasticsearch']
+      block:
+        - name: Install GPG Key and Repo (Debian)
+          apt_key:
+            url: https://artifacts.elastic.co/GPG-KEY-elasticsearch
+            state: present
+          when: ansible_os_family == "Debian"
+        - name: Install Elasticsearch Package
+          package:
+            name: elasticsearch
+            state: present
+        - name: Start Elasticsearch
+          service:
+            name: elasticsearch
+            state: started
+            enabled: yes
+
+    # --- KIBANA PLAY ---
+    - name: Install Kibana
+      when: inventory_hostname in groups['kibana']
+      block:
+        - name: Install Kibana Package
+          package:
+            name: kibana
+            state: present
+        - name: Configure Kibana to listen externally
+          lineinfile:
+            path: /etc/kibana/kibana.yml
+            regexp: '^#server.host:'
+            line: 'server.host: "0.0.0.0"'
+        - name: Start Kibana
+          service:
+            name: kibana
+            state: started
+            enabled: yes
+
+    # --- LOGSTASH PLAY ---
+    - name: Install Logstash
+      when: inventory_hostname in groups['logstash']
+      block:
+        - name: Install Logstash Package
+          package:
+            name: logstash
+            state: present
+        - name: Start Logstash
+          service:
+            name: logstash
+            state: started
+            enabled: yes
+
+    # --- LAMP STACK: DATABASE ---
+    - name: Install MariaDB
+      when: inventory_hostname in groups['lamp_db']
+      block:
+        - name: Install MariaDB Server
+          package:
+            name: "{{ 'mariadb-server' if ansible_os_family == 'Debian' else 'mariadb-server' }}"
+            state: present
+        - name: Start MariaDB
+          service:
+            name: mariadb
+            state: started
+            enabled: yes
+
+    # --- LAMP STACK: WEB (HTTPD + PHP) ---
+    - name: Install Apache and PHP
+      when: inventory_hostname in groups['lamp_web']
+      block:
+        - name: Install Web Essentials
+          package:
+            name: "{{ ['apache2', 'php', 'libapache2-mod-php'] if ansible_os_family == 'Debian' else ['httpd', 'php', 'php-mysqlnd'] }}"
+            state: present
+        - name: Start Apache
+          service:
+            name: "{{ 'apache2' if ansible_os_family == 'Debian' else 'httpd' }}"
+            state: started
+            enabled: yes
+
+    # --- NAGIOS CORE (Your Provided Code Integrated) ---
+    - name: Install Nagios Core
+      when: inventory_hostname in groups['nagios']
+      block:
+        - name: Install Essentials for Ubuntu
+          apt:
+            name: [build-essential, apache2, php, openssl, perl, make, php-gd, libgd-dev, libapache2-mod-php, libperl-dev, libssl-dev, daemon, wget, apache2-utils, unzip]
+            state: present
+            update_cache: yes
+          when: ansible_os_family == "Debian"
+
+        - name: Install Essentials for CentOS/RHEL
+          dnf:
+            name: [gcc, glibc, glibc-common, wget, unzip, httpd, php, gd, gd-devel, make, net-snmp, openssl-devel, perl, perl-devel, gettext, autoconf, automake, libtool]
+            state: present
+          when: ansible_os_family == "RedHat"
+
+        - name: Create Nagios group
+          group:
+            name: "{{ nagios_group }}"
+            state: present
+
+        - name: Create Nagios user
+          user:
+            name: "{{ nagios_user }}"
+            groups: "{{ nagios_group }}"
+            system: true
+            shell: /usr/sbin/nologin
+
+        - name: Add Apache user to Nagios group
+          user:
+            name: "{{ web_user }}"
+            groups: "{{ nagios_group }}"
+            append: yes
+
+        - name: Download and Extract Nagios Core
+          unarchive:
+            src: "https://assets.nagios.com/downloads/nagioscore/releases/nagios-{{ nagios_version }}.tar.gz"
+            dest: /tmp/
+            remote_src: yes
+
+        - name: Configure Nagios Core
+          command: "./configure --with-nagios-group={{ nagios_user }} --with-command-group={{ nagios_group }} --with-httpd-conf={{ apache_conf_dir }}"
+          args:
+            chdir: "/tmp/nagios-{{ nagios_version }}"
+
+        - name: Build and Install Nagios Core
+          shell: "make all && make install && make install-init && make install-config && make install-commandmode && make install-webconf"
+          args:
+            chdir: "/tmp/nagios-{{ nagios_version }}"
+
+        - name: Set Nagios web interface credentials
+          htpasswd:
+            path: /usr/local/nagios/etc/htpasswd.users
+            name: "{{ nagios_username }}"
+            password: "{{ nagios_password }}"
+            owner: "{{ nagios_user }}"
+            group: "{{ web_user }}"
+            mode: '0640'
+
+        - name: Enable Apache modules (Ubuntu)
+          apache2_module:
+            name: "{{ item }}"
+            state: present
+          loop: [rewrite, cgi]
+          when: ansible_os_family == "Debian"
+
+        - name: Download and Extract Nagios Plugins
+          unarchive:
+            src: "https://nagios-plugins.org/download/nagios-plugins-{{ nagios_plugins_version }}.tar.gz"
+            dest: /tmp/
+            remote_src: yes
+
+        - name: Build and Install Plugins
+          shell: "./configure --with-nagios-user={{ nagios_user }} --with-nagios-group={{ nagios_group }} && make && make install"
+          args:
+            chdir: "/tmp/nagios-plugins-{{ nagios_plugins_version }}"
+
+        - name: Start and Enable Services
+          service:
+            name: "{{ item }}"
+            state: restarted
+            enabled: yes
+          loop:
+            - "{{ 'apache2' if ansible_os_family == 'Debian' else 'httpd' }}"
+            - nagios

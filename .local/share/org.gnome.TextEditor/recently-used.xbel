@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///home/daniel/ssh%20key%20ko" added="2026-01-08T10:51:15.776093Z" modified="2026-03-12T09:28:10.810507Z" visited="2026-03-12T17:28:07.784423+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-03-12T09:28:10.810507Z" count="63"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/github.com" added="2026-01-15T10:33:39.468705Z" modified="2026-01-15T10:33:46.570138Z" visited="2026-01-15T18:33:36.296125+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-01-15T10:33:46.570138Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/CPE232_CARINO/install_apache.yml" added="2026-02-10T09:27:54.346649Z" modified="2026-03-12T09:28:10.810505Z" visited="2026-03-12T17:28:07.828566+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-03-12T09:28:10.810505Z" count="51"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/Sysad2carino/install_apache.yml" added="2026-02-10T09:28:10.345717Z" modified="2026-02-10T09:38:04.857263Z" visited="2026-02-10T17:37:36.517889+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-02-10T09:38:04.857262Z" count="19"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/CARINO_PrelimExam/ansible.cfg" added="2026-02-10T09:28:25.954037Z" modified="2026-02-10T09:38:04.857264Z" visited="2026-02-10T17:37:36.488858+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-02-10T09:38:04.857264Z" count="16"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/install_apache.yml" added="2026-02-10T09:28:54.349284Z" modified="2026-03-12T09:28:10.810502Z" visited="2026-03-12T17:28:07.783388+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-03-12T09:28:10.810502Z" count="48"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/install_gateway.yml" added="2026-02-10T09:28:59.242774Z" modified="2026-03-12T09:28:10.810512Z" visited="2026-03-12T17:28:07.785343+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-03-12T09:28:10.810511Z" count="48"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/Sysad2carino/install_git.yml" added="2026-02-10T09:29:16.407207Z" modified="2026-02-10T09:38:04.857259Z" visited="2026-02-10T17:37:36.518462+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-02-10T09:38:04.857259Z" count="11"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/Sysad2carino/install_mariadb.yml" added="2026-02-10T09:29:20.351685Z" modified="2026-02-10T09:38:04.857252Z" visited="2026-02-10T17:37:36.519224+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-02-10T09:38:04.857251Z" count="10"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/CARINO_PrelimExam/playbook.yml" added="2026-02-10T09:30:05.465232Z" modified="2026-03-12T09:28:10.810501Z" visited="2026-03-12T17:28:07.815130+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-03-12T09:28:10.810501Z" count="28"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/install_mariadb.yml" added="2026-02-10T09:38:10.758465Z" modified="2026-03-12T09:28:10.810506Z" visited="2026-03-12T17:28:07.784052+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-03-12T09:28:10.810506Z" count="36"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/apache/apache2%20install/main.yml" added="2026-02-10T09:46:03.512573Z" modified="2026-03-12T09:28:10.810491Z" visited="2026-03-12T17:28:07.782791+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-03-12T09:28:10.810491Z" count="29"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/ansible.cfg" added="2026-02-10T09:51:37.346729Z" modified="2026-03-12T09:28:10.810508Z" visited="2026-03-12T17:28:07.824899+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-03-12T09:28:10.810508Z" count="28"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/inventory.ini" added="2026-02-10T09:57:38.348811Z" modified="2026-03-12T09:28:10.810489Z" visited="2026-03-12T17:28:07.822584+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-03-12T09:28:10.810488Z" count="25"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/apache/apache2%20repo%20update%20ubuntu/main.yml" added="2026-02-10T09:59:37.344084Z" modified="2026-03-12T09:28:10.810511Z" visited="2026-03-12T17:28:07.786120+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-03-12T09:28:10.810510Z" count="24"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/apache/mariadb/main.yml" added="2026-02-10T10:01:39.349547Z" modified="2026-03-12T09:28:10.810500Z" visited="2026-03-12T17:28:07.782090+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-03-12T09:28:10.810500Z" count="23"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/sysadroles/ansible.cfg" added="2026-02-10T10:18:24.351539Z" modified="2026-03-12T09:28:10.810494Z" visited="2026-03-12T17:28:07.823644+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-03-12T09:28:10.810493Z" count="22"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/sysadroles/install_apache.yml" added="2026-02-10T10:18:46.353033Z" modified="2026-03-12T09:28:10.810499Z" visited="2026-03-12T17:28:07.824390+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-03-12T09:28:10.810499Z" count="21"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/carino12/inventory.cfg" added="2026-02-12T09:42:37.001069Z" modified="2026-03-12T09:28:10.810492Z" visited="2026-03-12T17:28:07.776404+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-03-12T09:28:10.810492Z" count="17"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/hoa6carino/ansible.cfg" added="2026-03-03T09:09:05.206837Z" modified="2026-03-12T09:28:10.810506Z" visited="2026-03-12T17:28:07.823186+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-03-12T09:28:10.810506Z" count="11"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/hoa6carino/inventory.ini" added="2026-03-03T09:09:22.194277Z" modified="2026-03-12T09:28:10.810504Z" visited="2026-03-12T17:28:07.830390+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-03-12T09:28:10.810504Z" count="9"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/hoa6carino/site.yml" added="2026-03-03T09:09:44.198238Z" modified="2026-03-12T09:28:10.810509Z" visited="2026-03-12T17:28:07.829606+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-03-12T09:28:10.810509Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/MIDTERMEXAM/ansible.cfg" added="2026-03-12T09:27:24.821340Z" modified="2026-03-12T09:28:10.810498Z" visited="2026-03-12T17:28:07.828932+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-03-12T09:28:10.810498Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/MIDTERMEXAM/inventory.ini" added="2026-03-12T09:27:47.821000Z" modified="2026-03-12T09:28:10.810497Z" visited="2026-03-12T17:28:07.827566+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-03-12T09:28:10.810497Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/daniel/MIDTERMEXAM/playbook.yml" added="2026-03-12T09:28:10.810495Z" modified="2026-03-12T09:28:10.810496Z" visited="2026-03-12T17:28:07.814221+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-03-12T09:28:10.810495Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>
